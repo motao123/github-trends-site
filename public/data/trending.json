@@ -1,8 +1,8 @@
 {
   "version": 1,
   "source": "actions",
-  "generatedAt": "2026-12-16T15:12:56.553Z",
-  "baselineAt": "2026-12-16T02:05:33.846Z",
+  "generatedAt": "2026-12-16T22:58:13.514Z",
+  "baselineAt": "2026-12-16T15:12:56.553Z",
   "periodCount": 125,
   "items": [
     {
@@ -12,10 +12,10 @@
       "name": "public-apis",
       "description": "A collective list of free APIs",
       "language": "Python",
-      "stars": 505112,
-      "forks": 57378,
-      "watchers": 505112,
-      "openIssues": 3656,
+      "stars": 505165,
+      "forks": 57393,
+      "watchers": 505165,
+      "openIssues": 3668,
       "topics": [
         "api",
         "apis",
@@ -33,23 +33,23 @@
       ],
       "license": "MIT",
       "createdAt": "2016-03-20T23:49:42Z",
-      "updatedAt": "2026-12-16T15:08:15Z",
+      "updatedAt": "2026-12-16T22:51:20Z",
       "pushedAt": "2026-12-13T19:53:29Z",
       "url": "https://github.com/public-apis/public-apis",
       "homepage": "https://APILayer.com/?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo",
       "periods": {
-        "week": 505112,
-        "month": 505112,
-        "quarter": 505112,
-        "half": 505112,
-        "year": 505112
+        "week": 505165,
+        "month": 505165,
+        "quarter": 505165,
+        "half": 505165,
+        "year": 505165
       },
       "growth": {
-        "week": 1400,
-        "month": 5816,
-        "quarter": 14688,
-        "half": 14688,
-        "year": 14688
+        "week": 1453,
+        "month": 5869,
+        "quarter": 14741,
+        "half": 14741,
+        "year": 14741
       },
       "covered": {
         "week": 8,
@@ -66,10 +66,10 @@
       "name": "rea",
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "language": "TypeScript",
-      "stars": 501441,
-      "forks": 120199,
-      "watchers": 501441,
-      "openIssues": 1166,
+      "stars": 501758,
+      "forks": 120240,
+      "watchers": 501758,
+      "openIssues": 1215,
       "topics": [
         "agent-skills",
         "ai",
@@ -94,23 +94,23 @@
       ],
       "license": "MIT",
       "createdAt": "2026-04-14T00:51:32Z",
-      "updatedAt": "2026-12-16T15:10:52Z",
-      "pushedAt": "2026-12-16T15:09:36Z",
+      "updatedAt": "2026-12-16T22:57:39Z",
+      "pushedAt": "2026-12-16T22:54:58Z",
       "url": "https://github.com/morluto/rea",
       "homepage": "https://rea.tools",
       "periods": {
-        "week": 501441,
-        "month": 501441,
-        "quarter": 501441,
-        "half": 501441,
-        "year": 501441
+        "week": 501758,
+        "month": 501758,
+        "quarter": 501758,
+        "half": 501758,
+        "year": 501758
       },
       "growth": {
-        "week": 7972,
-        "month": 39527,
-        "quarter": 167915,
-        "half": 167915,
-        "year": 167915
+        "week": 8289,
+        "month": 39844,
+        "quarter": 168232,
+        "half": 168232,
+        "year": 168232
       },
       "covered": {
         "week": 8,
@@ -127,10 +127,10 @@
       "name": "freeCodeCamp",
       "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
       "language": "TypeScript",
-      "stars": 460321,
+      "stars": 460335,
       "forks": 47272,
-      "watchers": 460321,
-      "openIssues": 141,
+      "watchers": 460335,
+      "openIssues": 136,
       "topics": [
         "careers",
         "certification",
@@ -150,23 +150,23 @@
       ],
       "license": "BSD-3-Clause",
       "createdAt": "2014-12-24T17:49:19Z",
-      "updatedAt": "2026-12-16T14:53:32Z",
-      "pushedAt": "2026-12-16T14:26:43Z",
+      "updatedAt": "2026-12-16T22:45:20Z",
+      "pushedAt": "2026-12-16T21:17:47Z",
       "url": "https://github.com/freeCodeCamp/freeCodeCamp",
       "homepage": "https://contribute.freecodecamp.org",
       "periods": {
-        "week": 460321,
-        "month": 460321,
-        "quarter": 460321,
-        "half": 460321,
-        "year": 460321
+        "week": 460335,
+        "month": 460335,
+        "quarter": 460335,
+        "half": 460335,
+        "year": 460336
       },
       "growth": {
-        "week": 259,
-        "month": 1159,
-        "quarter": 2834,
-        "half": 2834,
-        "year": 2834
+        "week": 273,
+        "month": 1173,
+        "quarter": 2848,
+        "half": 2848,
+        "year": 2848
       },
       "covered": {
         "week": 7,
@@ -183,10 +183,10 @@
       "name": "free-programming-books",
       "description": ":books: Freely available programming books",
       "language": "Python",
-      "stars": 403865,
-      "forks": 67365,
-      "watchers": 403865,
-      "openIssues": 161,
+      "stars": 403886,
+      "forks": 67363,
+      "watchers": 403886,
+      "openIssues": 162,
       "topics": [
         "books",
         "education",
@@ -196,23 +196,23 @@
       ],
       "license": "CC-BY-4.0",
       "createdAt": "2013-10-11T06:50:37Z",
-      "updatedAt": "2026-12-16T15:01:33Z",
+      "updatedAt": "2026-12-16T22:41:10Z",
       "pushedAt": "2026-12-15T03:03:35Z",
       "url": "https://github.com/EbookFoundation/free-programming-books",
       "homepage": "https://ebookfoundation.github.io/free-programming-books/",
       "periods": {
-        "week": 403865,
-        "month": 403865,
-        "quarter": 403865,
-        "half": 403865,
-        "year": 403865
+        "week": 403886,
+        "month": 403886,
+        "quarter": 403886,
+        "half": 403886,
+        "year": 403886
       },
       "growth": {
-        "week": 381,
-        "month": 2212,
-        "quarter": 4361,
-        "half": 4361,
-        "year": 4361
+        "week": 402,
+        "month": 2233,
+        "quarter": 4382,
+        "half": 4382,
+        "year": 4382
       },
       "covered": {
         "week": 8,
@@ -229,10 +229,10 @@
       "name": "openclaw",
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
       "language": "TypeScript",
-      "stars": 396300,
-      "forks": 83222,
-      "watchers": 396300,
-      "openIssues": 10758,
+      "stars": 396323,
+      "forks": 83229,
+      "watchers": 396323,
+      "openIssues": 10682,
       "topics": [
         "ai",
         "assistant",
@@ -244,23 +244,23 @@
       ],
       "license": "MIT",
       "createdAt": "2025-11-24T10:16:47Z",
-      "updatedAt": "2026-12-16T15:06:19Z",
-      "pushedAt": "2026-12-16T15:12:20Z",
+      "updatedAt": "2026-12-16T22:51:31Z",
+      "pushedAt": "2026-12-16T22:57:29Z",
       "url": "https://github.com/openclaw/openclaw",
       "homepage": "https://openclaw.ai",
       "periods": {
-        "week": 396300,
-        "month": 396300,
-        "quarter": 396300,
-        "half": 396300,
-        "year": 396300
+        "week": 396323,
+        "month": 396323,
+        "quarter": 396323,
+        "half": 396323,
+        "year": 396323
       },
       "growth": {
-        "week": 440,
-        "month": 1767,
-        "quarter": 4053,
-        "half": 4053,
-        "year": 4053
+        "week": 463,
+        "month": 1790,
+        "quarter": 4076,
+        "half": 4076,
+        "year": 4076
       },
       "covered": {
         "week": 8,
@@ -277,9 +277,9 @@
       "name": "developer-roadmap",
       "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
       "language": "TypeScript",
-      "stars": 373923,
+      "stars": 373946,
       "forks": 45500,
-      "watchers": 373923,
+      "watchers": 373946,
       "openIssues": 1,
       "topics": [
         "angular-roadmap",
@@ -303,23 +303,23 @@
       ],
       "license": "NOASSERTION",
       "createdAt": "2017-03-15T13:45:52Z",
-      "updatedAt": "2026-12-16T14:57:15Z",
-      "pushedAt": "2026-12-16T14:58:13Z",
+      "updatedAt": "2026-12-16T22:56:33Z",
+      "pushedAt": "2026-12-16T17:26:40Z",
       "url": "https://github.com/nilbuild/developer-roadmap",
       "homepage": "https://roadmap.sh",
       "periods": {
-        "week": 373923,
-        "month": 373923,
-        "quarter": 373923,
-        "half": 373923,
-        "year": 373923
+        "week": 373946,
+        "month": 373946,
+        "quarter": 373946,
+        "half": 373946,
+        "year": 373946
       },
       "growth": {
-        "week": 376,
-        "month": 1846,
-        "quarter": 4054,
-        "half": 4054,
-        "year": 4054
+        "week": 399,
+        "month": 1869,
+        "quarter": 4077,
+        "half": 4077,
+        "year": 4077
       },
       "covered": {
         "week": 8,
@@ -336,30 +336,30 @@
       "name": "skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": 349200,
-      "forks": 29666,
-      "watchers": 349200,
-      "openIssues": 226,
+      "stars": 349524,
+      "forks": 29681,
+      "watchers": 349524,
+      "openIssues": 228,
       "topics": [],
       "license": "MIT",
       "createdAt": "2026-02-03T11:15:53Z",
-      "updatedAt": "2026-12-16T15:10:47Z",
+      "updatedAt": "2026-12-16T22:57:08Z",
       "pushedAt": "2026-12-16T08:07:36Z",
       "url": "https://github.com/mattpocock/skills",
       "homepage": "https://aihero.dev/skills",
       "periods": {
-        "week": 349200,
-        "month": 349200,
-        "quarter": 349200,
-        "half": 349200,
-        "year": 349200
+        "week": 349524,
+        "month": 349525,
+        "quarter": 349525,
+        "half": 349525,
+        "year": 349525
       },
       "growth": {
-        "week": 6462,
-        "month": 24045,
-        "quarter": 52026,
-        "half": 52026,
-        "year": 52026
+        "week": 6786,
+        "month": 24369,
+        "quarter": 52350,
+        "half": 52350,
+        "year": 52350
       },
       "covered": {
         "week": 8,
@@ -376,9 +376,9 @@
       "name": "awesome-selfhosted",
       "description": "A list of Free Software network services and web applications which can be hosted on your own servers",
       "language": "—",
-      "stars": 346765,
-      "forks": 16168,
-      "watchers": 346765,
+      "stars": 346876,
+      "forks": 16175,
+      "watchers": 346876,
       "openIssues": 0,
       "topics": [
         "awesome",
@@ -392,23 +392,23 @@
       ],
       "license": "NOASSERTION",
       "createdAt": "2015-06-01T02:33:17Z",
-      "updatedAt": "2026-12-16T15:10:22Z",
-      "pushedAt": "2026-12-16T12:09:19Z",
+      "updatedAt": "2026-12-16T22:56:11Z",
+      "pushedAt": "2026-12-16T16:01:48Z",
       "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
       "homepage": "https://awesome-selfhosted.net/",
       "periods": {
-        "week": 346765,
-        "month": 346766,
-        "quarter": 346766,
-        "half": 346766,
-        "year": 346766
+        "week": 346876,
+        "month": 346876,
+        "quarter": 346876,
+        "half": 346876,
+        "year": 346876
       },
       "growth": {
-        "week": 2416,
-        "month": 9346,
-        "quarter": 18465,
-        "half": 18465,
-        "year": 18465
+        "week": 2527,
+        "month": 9457,
+        "quarter": 18576,
+        "half": 18576,
+        "year": 18576
       },
       "covered": {
         "week": 8,
@@ -425,10 +425,10 @@
       "name": "awesome-python",
       "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
       "language": "Python",
-      "stars": 340454,
-      "forks": 29242,
-      "watchers": 340454,
-      "openIssues": 21,
+      "stars": 340510,
+      "forks": 29244,
+      "watchers": 340510,
+      "openIssues": 22,
       "topics": [
         "awesome",
         "awesome-list",
@@ -439,23 +439,23 @@
       ],
       "license": "NOASSERTION",
       "createdAt": "2014-06-27T21:00:06Z",
-      "updatedAt": "2026-12-16T15:12:20Z",
+      "updatedAt": "2026-12-16T22:57:32Z",
       "pushedAt": "2026-12-10T19:51:30Z",
       "url": "https://github.com/vinta/awesome-python",
       "homepage": "https://awesome-python.com/",
       "periods": {
-        "week": 340454,
-        "month": 340454,
-        "quarter": 340454,
-        "half": 340454,
-        "year": 340454
+        "week": 340510,
+        "month": 340510,
+        "quarter": 340510,
+        "half": 340510,
+        "year": 340510
       },
       "growth": {
-        "week": 1645,
-        "month": 6296,
-        "quarter": 12638,
-        "half": 12638,
-        "year": 12638
+        "week": 1701,
+        "month": 6352,
+        "quarter": 12694,
+        "half": 12694,
+        "year": 12694
       },
       "covered": {
         "week": 8,
@@ -472,10 +472,10 @@
       "name": "superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 339021,
-      "forks": 30242,
-      "watchers": 339021,
-      "openIssues": 243,
+      "stars": 339187,
+      "forks": 30254,
+      "watchers": 339187,
+      "openIssues": 238,
       "topics": [
         "ai",
         "brainstorming",
@@ -488,23 +488,23 @@
       ],
       "license": "MIT",
       "createdAt": "2025-10-09T19:45:18Z",
-      "updatedAt": "2026-12-16T15:09:40Z",
-      "pushedAt": "2026-12-15T23:21:03Z",
+      "updatedAt": "2026-12-16T22:55:11Z",
+      "pushedAt": "2026-12-16T18:56:55Z",
       "url": "https://github.com/obra/superpowers",
       "homepage": "",
       "periods": {
-        "week": 339021,
-        "month": 339021,
-        "quarter": 339021,
-        "half": 339021,
-        "year": 339021
+        "week": 339187,
+        "month": 339187,
+        "quarter": 339187,
+        "half": 339187,
+        "year": 339187
       },
       "growth": {
-        "week": 4113,
-        "month": 21211,
-        "quarter": 37139,
-        "half": 37139,
-        "year": 37139
+        "week": 4279,
+        "month": 21377,
+        "quarter": 37305,
+        "half": 37305,
+        "year": 37305
       },
       "covered": {
         "week": 8,
@@ -521,10 +521,10 @@
       "name": "ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
-      "stars": 323793,
-      "forks": 47364,
-      "watchers": 323793,
-      "openIssues": 284,
+      "stars": 323927,
+      "forks": 47378,
+      "watchers": 323927,
+      "openIssues": 287,
       "topics": [
         "ai-agents",
         "anthropic",
@@ -537,23 +537,23 @@
       ],
       "license": "MIT",
       "createdAt": "2026-01-18T00:51:51Z",
-      "updatedAt": "2026-12-16T15:10:05Z",
+      "updatedAt": "2026-12-16T22:57:09Z",
       "pushedAt": "2026-12-16T02:51:03Z",
       "url": "https://github.com/affaan-m/ECC",
       "homepage": "https://ecc.tools",
       "periods": {
-        "week": 323793,
-        "month": 323793,
-        "quarter": 323793,
-        "half": 323793,
-        "year": 323793
+        "week": 323927,
+        "month": 323927,
+        "quarter": 323927,
+        "half": 323927,
+        "year": 323927
       },
       "growth": {
-        "week": 4484,
-        "month": 19961,
-        "quarter": 39894,
-        "half": 39894,
-        "year": 39894
+        "week": 4618,
+        "month": 20095,
+        "quarter": 40028,
+        "half": 40028,
+        "year": 40028
       },
       "covered": {
         "week": 8,
@@ -570,9 +570,9 @@
       "name": "deepseek-harness",
       "description": "DeepSeek Harness: Everything is a Plugin.",
       "language": "TypeScript",
-      "stars": 295949,
-      "forks": 37248,
-      "watchers": 295949,
+      "stars": 296078,
+      "forks": 37254,
+      "watchers": 296078,
       "openIssues": 0,
       "topics": [
         "ai-agents",
@@ -582,23 +582,23 @@
       ],
       "license": "MIT",
       "createdAt": "2026-08-13T11:56:32Z",
-      "updatedAt": "2026-12-16T15:11:43Z",
+      "updatedAt": "2026-12-16T22:56:45Z",
       "pushedAt": "2026-12-16T08:21:56Z",
       "url": "https://github.com/deepseek-ai/deepseek-harness",
       "homepage": "https://deepseek.com/harness",
       "periods": {
-        "week": 295949,
-        "month": 295949,
-        "quarter": 295949,
-        "half": 295949,
-        "year": 295949
+        "week": 296078,
+        "month": 296078,
+        "quarter": 296078,
+        "half": 296078,
+        "year": 296078
       },
       "growth": {
-        "week": 3648,
-        "month": 14345,
-        "quarter": 41894,
-        "half": 41894,
-        "year": 41894
+        "week": 3777,
+        "month": 14474,
+        "quarter": 42023,
+        "half": 42023,
+        "year": 42023
       },
       "covered": {
         "week": 8,
@@ -615,9 +615,9 @@
       "name": "project-based-learning",
       "description": "Curated list of project-based tutorials",
       "language": "Python",
-      "stars": 291653,
-      "forks": 36917,
-      "watchers": 291653,
+      "stars": 291711,
+      "forks": 36922,
+      "watchers": 291711,
       "openIssues": 223,
       "topics": [
         "beginner-project",
@@ -631,23 +631,23 @@
       ],
       "license": "MIT",
       "createdAt": "2017-04-12T05:07:46Z",
-      "updatedAt": "2026-12-16T15:05:16Z",
+      "updatedAt": "2026-12-16T22:51:21Z",
       "pushedAt": "2026-12-14T06:48:21Z",
       "url": "https://github.com/practical-tutorials/project-based-learning",
       "homepage": "",
       "periods": {
-        "week": 291653,
-        "month": 291653,
-        "quarter": 291653,
-        "half": 291653,
-        "year": 291653
+        "week": 291711,
+        "month": 291711,
+        "quarter": 291711,
+        "half": 291711,
+        "year": 291711
       },
       "growth": {
-        "week": 439,
-        "month": 1848,
-        "quarter": 4369,
-        "half": 4369,
-        "year": 4369
+        "week": 497,
+        "month": 1906,
+        "quarter": 4427,
+        "half": 4427,
+        "year": 4427
       },
       "covered": {
         "week": 8,
@@ -664,10 +664,10 @@
       "name": "hermes-agent",
       "description": "The agent that grows with you",
       "language": "Python",
-      "stars": 273429,
-      "forks": 62663,
-      "watchers": 273429,
-      "openIssues": 56601,
+      "stars": 273535,
+      "forks": 62708,
+      "watchers": 273535,
+      "openIssues": 56769,
       "topics": [
         "ai",
         "ai-agent",
@@ -685,23 +685,23 @@
       ],
       "license": "NOASSERTION",
       "createdAt": "2025-07-22T22:22:28Z",
-      "updatedAt": "2026-12-16T15:06:38Z",
-      "pushedAt": "2026-12-16T15:02:59Z",
+      "updatedAt": "2026-12-16T22:57:10Z",
+      "pushedAt": "2026-12-16T22:57:36Z",
       "url": "https://github.com/NousResearch/hermes-agent",
       "homepage": "https://hermesagent.com",
       "periods": {
-        "week": 273429,
-        "month": 273429,
-        "quarter": 273429,
-        "half": 273429,
-        "year": 273429
+        "week": 273535,
+        "month": 273535,
+        "quarter": 273535,
+        "half": 273535,
+        "year": 273535
       },
       "growth": {
-        "week": 4176,
-        "month": 9792,
-        "quarter": 18237,
-        "half": 18237,
-        "year": 18237
+        "week": 4282,
+        "month": 9898,
+        "quarter": 18343,
+        "half": 18343,
+        "year": 18343
       },
       "covered": {
         "week": 8,
@@ -718,30 +718,30 @@
       "name": "linux",
       "description": "Linux kernel source tree",
       "language": "C",
-      "stars": 256948,
-      "forks": 66976,
-      "watchers": 256948,
+      "stars": 256977,
+      "forks": 66984,
+      "watchers": 256977,
       "openIssues": 3,
       "topics": [],
       "license": "NOASSERTION",
       "createdAt": "2011-09-04T22:48:12Z",
-      "updatedAt": "2026-12-16T15:12:21Z",
-      "pushedAt": "2026-12-16T01:39:23Z",
+      "updatedAt": "2026-12-16T22:44:43Z",
+      "pushedAt": "2026-12-16T17:25:48Z",
       "url": "https://github.com/torvalds/linux",
       "homepage": "",
       "periods": {
-        "week": 256948,
-        "month": 256948,
-        "quarter": 256948,
-        "half": 256948,
-        "year": 256948
+        "week": 256977,
+        "month": 256977,
+        "quarter": 256977,
+        "half": 256977,
+        "year": 256977
       },
       "growth": {
-        "week": 444,
-        "month": 3402,
-        "quarter": 6693,
-        "half": 6693,
-        "year": 6693
+        "week": 473,
+        "month": 3431,
+        "quarter": 6722,
+        "half": 6722,
+        "year": 6722
       },
       "covered": {
         "week": 6,
@@ -758,9 +758,9 @@
       "name": "react",
       "description": "The library for web and native user interfaces.",
       "language": "JavaScript",
-      "stars": 251428,
-      "forks": 51916,
-      "watchers": 251428,
+      "stars": 251439,
+      "forks": 51918,
+      "watchers": 251439,
       "openIssues": 1754,
       "topics": [
         "declarative",
@@ -772,23 +772,23 @@
       ],
       "license": "MIT",
       "createdAt": "2013-05-24T16:15:54Z",
-      "updatedAt": "2026-12-16T14:56:25Z",
-      "pushedAt": "2026-12-16T05:21:20Z",
+      "updatedAt": "2026-12-16T22:33:01Z",
+      "pushedAt": "2026-12-16T22:54:48Z",
       "url": "https://github.com/react/react",
       "homepage": "https://react.dev",
       "periods": {
-        "week": 251428,
-        "month": 251428,
-        "quarter": 251428,
-        "half": 251428,
-        "year": 251428
+        "week": 251439,
+        "month": 251439,
+        "quarter": 251439,
+        "half": 251439,
+        "year": 251439
       },
       "growth": {
-        "week": 108,
-        "month": 1201,
-        "quarter": 2990,
-        "half": 2990,
-        "year": 2990
+        "week": 119,
+        "month": 1212,
+        "quarter": 3001,
+        "half": 3001,
+        "year": 3001
       },
       "covered": {
         "week": 7,
@@ -805,30 +805,30 @@
       "name": "opencode",
       "description": "The open source coding agent.",
       "language": "Rust",
-      "stars": 233510,
-      "forks": 32071,
-      "watchers": 233510,
-      "openIssues": 4540,
+      "stars": 233596,
+      "forks": 32091,
+      "watchers": 233596,
+      "openIssues": 4549,
       "topics": [],
       "license": "MIT",
       "createdAt": "2025-04-30T20:08:00Z",
-      "updatedAt": "2026-12-16T15:06:52Z",
-      "pushedAt": "2026-12-16T15:07:28Z",
+      "updatedAt": "2026-12-16T22:52:04Z",
+      "pushedAt": "2026-12-16T22:57:35Z",
       "url": "https://github.com/anomalyco/opencode",
       "homepage": "https://opencode.ai",
       "periods": {
-        "week": 233510,
-        "month": 233510,
-        "quarter": 233510,
-        "half": 233511,
-        "year": 233511
+        "week": 233596,
+        "month": 233596,
+        "quarter": 233596,
+        "half": 233596,
+        "year": 233596
       },
       "growth": {
-        "week": 1685,
-        "month": 6455,
-        "quarter": 16039,
-        "half": 16039,
-        "year": 16039
+        "week": 1771,
+        "month": 6541,
+        "quarter": 16125,
+        "half": 16125,
+        "year": 16125
       },
       "covered": {
         "week": 8,
@@ -845,10 +845,10 @@
       "name": "firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
-      "stars": 220979,
-      "forks": 11640,
-      "watchers": 220979,
-      "openIssues": 960,
+      "stars": 221101,
+      "forks": 11647,
+      "watchers": 221101,
+      "openIssues": 966,
       "topics": [
         "ai",
         "ai-agents",
@@ -872,23 +872,23 @@
       ],
       "license": "AGPL-3.0",
       "createdAt": "2024-04-15T21:02:29Z",
-      "updatedAt": "2026-12-16T15:11:54Z",
-      "pushedAt": "2026-12-16T13:02:09Z",
+      "updatedAt": "2026-12-16T22:54:11Z",
+      "pushedAt": "2026-12-16T22:53:12Z",
       "url": "https://github.com/firecrawl/firecrawl",
       "homepage": "https://firecrawl.dev",
       "periods": {
-        "week": 220979,
-        "month": 220979,
-        "quarter": 220979,
-        "half": 220979,
-        "year": 220979
+        "week": 221101,
+        "month": 221101,
+        "quarter": 221101,
+        "half": 221101,
+        "year": 221101
       },
       "growth": {
-        "week": 2690,
-        "month": 18924,
-        "quarter": 27975,
-        "half": 27975,
-        "year": 27975
+        "week": 2812,
+        "month": 19046,
+        "quarter": 28097,
+        "half": 28097,
+        "year": 28097
       },
       "covered": {
         "week": 8,
@@ -905,10 +905,10 @@
       "name": "yt-dlp",
       "description": "A feature-rich command-line audio/video downloader",
       "language": "Python",
-      "stars": 215988,
-      "forks": 19190,
-      "watchers": 215988,
-      "openIssues": 2737,
+      "stars": 216054,
+      "forks": 19194,
+      "watchers": 216054,
+      "openIssues": 2740,
       "topics": [
         "cli",
         "downloader",
@@ -920,23 +920,23 @@
       ],
       "license": "Unlicense",
       "createdAt": "2020-10-26T04:22:55Z",
-      "updatedAt": "2026-12-16T15:11:00Z",
+      "updatedAt": "2026-12-16T22:51:21Z",
       "pushedAt": "2026-12-14T23:53:01Z",
       "url": "https://github.com/yt-dlp/yt-dlp",
       "homepage": "https://discord.gg/H5MNcFW63r",
       "periods": {
-        "week": 215988,
-        "month": 215988,
-        "quarter": 215988,
-        "half": 215988,
-        "year": 215988
+        "week": 216054,
+        "month": 216054,
+        "quarter": 216054,
+        "half": 216054,
+        "year": 216054
       },
       "growth": {
-        "week": 2058,
-        "month": 7881,
-        "quarter": 16463,
-        "half": 16463,
-        "year": 16463
+        "week": 2124,
+        "month": 7947,
+        "quarter": 16529,
+        "half": 16529,
+        "year": 16529
       },
       "covered": {
         "week": 8,
@@ -953,10 +953,10 @@
       "name": "ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
-      "stars": 214441,
-      "forks": 12739,
-      "watchers": 214441,
-      "openIssues": 402,
+      "stars": 214675,
+      "forks": 12760,
+      "watchers": 214675,
+      "openIssues": 408,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -971,23 +971,23 @@
       ],
       "license": "MIT",
       "createdAt": "2026-06-12T00:52:37Z",
-      "updatedAt": "2026-12-16T15:12:21Z",
+      "updatedAt": "2026-12-16T22:57:41Z",
       "pushedAt": "2026-12-14T17:44:57Z",
       "url": "https://github.com/DietrichGebert/ponytail",
       "homepage": "https://ponytail.dev",
       "periods": {
-        "week": 214441,
-        "month": 214441,
-        "quarter": 214441,
-        "half": 214441,
-        "year": 214441
+        "week": 214675,
+        "month": 214675,
+        "quarter": 214675,
+        "half": 214675,
+        "year": 214675
       },
       "growth": {
-        "week": 7312,
-        "month": 23000,
-        "quarter": 46658,
-        "half": 46658,
-        "year": 46658
+        "week": 7546,
+        "month": 23234,
+        "quarter": 46892,
+        "half": 46892,
+        "year": 46892
       },
       "covered": {
         "week": 8,
@@ -1004,10 +1004,10 @@
       "name": "n8n",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
       "language": "TypeScript",
-      "stars": 214328,
-      "forks": 61878,
-      "watchers": 214328,
-      "openIssues": 1190,
+      "stars": 214364,
+      "forks": 61877,
+      "watchers": 214364,
+      "openIssues": 1192,
       "topics": [
         "ai",
         "apis",
@@ -1032,23 +1032,23 @@
       ],
       "license": "NOASSERTION",
       "createdAt": "2019-06-22T09:24:21Z",
-      "updatedAt": "2026-12-16T14:58:58Z",
-      "pushedAt": "2026-12-16T15:09:37Z",
+      "updatedAt": "2026-12-16T22:42:06Z",
+      "pushedAt": "2026-12-16T22:45:04Z",
       "url": "https://github.com/n8n-io/n8n",
       "homepage": "https://n8n.io",
       "periods": {
-        "week": 214328,
-        "month": 214328,
-        "quarter": 214328,
-        "half": 214328,
-        "year": 214328
+        "week": 214364,
+        "month": 214364,
+        "quarter": 214364,
+        "half": 214364,
+        "year": 214364
       },
       "growth": {
-        "week": 814,
-        "month": 3899,
-        "quarter": 6493,
-        "half": 6493,
-        "year": 6493
+        "week": 850,
+        "month": 3935,
+        "quarter": 6529,
+        "half": 6529,
+        "year": 6529
       },
       "covered": {
         "week": 8,
@@ -1065,9 +1065,9 @@
       "name": "computer-science",
       "description": "🎓 Path to a free self-taught education in Computer Science!",
       "language": "HTML",
-      "stars": 213579,
-      "forks": 26545,
-      "watchers": 213579,
+      "stars": 213611,
+      "forks": 26546,
+      "watchers": 213611,
       "openIssues": 35,
       "topics": [
         "awesome-list",
@@ -1077,23 +1077,23 @@
       ],
       "license": "MIT",
       "createdAt": "2014-05-04T00:18:39Z",
-      "updatedAt": "2026-12-16T15:08:49Z",
+      "updatedAt": "2026-12-16T22:51:19Z",
       "pushedAt": "2026-12-09T03:50:07Z",
       "url": "https://github.com/ossu/computer-science",
       "homepage": "https://cs.ossu.dev",
       "periods": {
-        "week": 213579,
-        "month": 213579,
-        "quarter": 213579,
-        "half": 213579,
-        "year": 213579
+        "week": 213611,
+        "month": 213611,
+        "quarter": 213611,
+        "half": 213611,
+        "year": 213611
       },
       "growth": {
-        "week": 1188,
-        "month": 2451,
-        "quarter": 3516,
-        "half": 3516,
-        "year": 3516
+        "week": 1220,
+        "month": 2483,
+        "quarter": 3548,
+        "half": 3548,
+        "year": 3548
       },
       "covered": {
         "week": 8,
@@ -1110,10 +1110,10 @@
       "name": "markitdown",
       "description": "Python tool for converting files and office documents to Markdown.",
       "language": "Python",
-      "stars": 202268,
-      "forks": 15513,
-      "watchers": 202268,
-      "openIssues": 953,
+      "stars": 202334,
+      "forks": 15514,
+      "watchers": 202334,
+      "openIssues": 954,
       "topics": [
         "autogen",
         "autogen-extension",
@@ -1125,23 +1125,23 @@
       ],
       "license": "MIT",
       "createdAt": "2024-11-13T19:56:40Z",
-      "updatedAt": "2026-12-16T15:12:17Z",
+      "updatedAt": "2026-12-16T22:54:14Z",
       "pushedAt": "2026-12-14T08:12:46Z",
       "url": "https://github.com/microsoft/markitdown",
       "homepage": "",
       "periods": {
-        "week": 202268,
-        "month": 202268,
-        "quarter": 202268,
-        "half": 202268,
-        "year": 202268
+        "week": 202334,
+        "month": 202334,
+        "quarter": 202334,
+        "half": 202334,
+        "year": 202334
       },
       "growth": {
-        "week": 1873,
-        "month": 6703,
-        "quarter": 11122,
-        "half": 11122,
-        "year": 11122
+        "week": 1939,
+        "month": 6769,
+        "quarter": 11188,
+        "half": 11188,
+        "year": 11188
       },
       "covered": {
         "week": 8,
@@ -1158,10 +1158,10 @@
       "name": "tensorflow",
       "description": "An Open Source Machine Learning Framework for Everyone",
       "language": "C++",
-      "stars": 200172,
-      "forks": 77181,
-      "watchers": 200172,
-      "openIssues": 3497,
+      "stars": 200185,
+      "forks": 77179,
+      "watchers": 200185,
+      "openIssues": 3495,
       "topics": [
         "deep-learning",
         "deep-neural-networks",
@@ -1174,23 +1174,23 @@
       ],
       "license": "Apache-2.0",
       "createdAt": "2015-11-07T01:19:20Z",
-      "updatedAt": "2026-12-16T14:39:33Z",
-      "pushedAt": "2026-12-16T15:08:13Z",
+      "updatedAt": "2026-12-16T22:04:14Z",
+      "pushedAt": "2026-12-16T22:48:54Z",
       "url": "https://github.com/tensorflow/tensorflow",
       "homepage": "https://tensorflow.org",
       "periods": {
-        "week": 200172,
-        "month": 200172,
-        "quarter": 200172,
-        "half": 200172,
-        "year": 200172
+        "week": 200185,
+        "month": 200185,
+        "quarter": 200185,
+        "half": 200185,
+        "year": 200185
       },
       "growth": {
-        "week": 75,
-        "month": 1035,
-        "quarter": 1714,
-        "half": 1714,
-        "year": 1714
+        "week": 88,
+        "month": 1048,
+        "quarter": 1727,
+        "half": 1727,
+        "year": 1727
       },
       "covered": {
         "week": 5,
@@ -1207,10 +1207,10 @@
       "name": "awesome-go",
       "description": "A curated list of awesome Go frameworks, libraries and software",
       "language": "Go",
-      "stars": 199888,
-      "forks": 13873,
-      "watchers": 199888,
-      "openIssues": 77,
+      "stars": 199953,
+      "forks": 13877,
+      "watchers": 199953,
+      "openIssues": 79,
       "topics": [
         "awesome",
         "awesome-list",
@@ -1221,23 +1221,23 @@
       ],
       "license": "MIT",
       "createdAt": "2014-07-06T13:42:15Z",
-      "updatedAt": "2026-12-16T15:12:21Z",
+      "updatedAt": "2026-12-16T22:56:15Z",
       "pushedAt": "2026-12-16T10:00:07Z",
       "url": "https://github.com/avelino/awesome-go",
       "homepage": "https://awesome-go.com",
       "periods": {
-        "week": 199888,
-        "month": 199888,
-        "quarter": 199888,
-        "half": 199888,
-        "year": 199888
+        "week": 199953,
+        "month": 199953,
+        "quarter": 199953,
+        "half": 199953,
+        "year": 199953
       },
       "growth": {
-        "week": 1458,
-        "month": 5777,
-        "quarter": 10660,
-        "half": 10660,
-        "year": 10660
+        "week": 1523,
+        "month": 5842,
+        "quarter": 10725,
+        "half": 10725,
+        "year": 10725
       },
       "covered": {
         "week": 8,
@@ -1248,29 +1248,75 @@
       }
     },
     {
+      "id": 41881900,
+      "fullName": "microsoft/vscode",
+      "owner": "microsoft",
+      "name": "vscode",
+      "description": "Visual Studio Code",
+      "language": "TypeScript",
+      "stars": 194426,
+      "forks": 43817,
+      "watchers": 194426,
+      "openIssues": 21654,
+      "topics": [
+        "editor",
+        "electron",
+        "microsoft",
+        "typescript",
+        "visual-studio-code"
+      ],
+      "license": "MIT",
+      "createdAt": "2015-09-03T20:23:38Z",
+      "updatedAt": "2026-12-16T22:42:25Z",
+      "pushedAt": "2026-12-16T22:52:08Z",
+      "url": "https://github.com/microsoft/vscode",
+      "homepage": "https://code.visualstudio.com",
+      "periods": {
+        "week": 194426,
+        "month": 194426,
+        "quarter": 194426,
+        "half": 194426,
+        "year": 194426
+      },
+      "growth": {
+        "week": 155,
+        "month": 1732,
+        "quarter": 3404,
+        "half": 3404,
+        "year": 3404
+      },
+      "covered": {
+        "week": 6,
+        "month": 27,
+        "quarter": 55,
+        "half": 55,
+        "year": 55
+      }
+    },
+    {
       "id": 1197021090,
       "fullName": "ultraworkers/claw-code",
       "owner": "ultraworkers",
       "name": "claw-code",
       "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
       "language": "Rust",
-      "stars": 194439,
-      "forks": 106687,
-      "watchers": 194439,
-      "openIssues": 2,
+      "stars": 194424,
+      "forks": 106682,
+      "watchers": 194424,
+      "openIssues": 1,
       "topics": [],
       "license": "MIT",
       "createdAt": "2026-03-31T08:58:08Z",
-      "updatedAt": "2026-12-16T15:03:25Z",
-      "pushedAt": "2026-12-16T15:10:03Z",
+      "updatedAt": "2026-12-16T22:51:34Z",
+      "pushedAt": "2026-12-16T22:56:18Z",
       "url": "https://github.com/ultraworkers/claw-code",
       "homepage": "",
       "periods": {
-        "week": 194439,
-        "month": 194439,
-        "quarter": 194439,
-        "half": 194439,
-        "year": 194439
+        "week": 194424,
+        "month": 194424,
+        "quarter": 194424,
+        "half": 194424,
+        "year": 194424
       },
       "growth": {
         "week": 9,
@@ -1288,62 +1334,16 @@
       }
     },
     {
-      "id": 41881900,
-      "fullName": "microsoft/vscode",
-      "owner": "microsoft",
-      "name": "vscode",
-      "description": "Visual Studio Code",
-      "language": "TypeScript",
-      "stars": 194411,
-      "forks": 43808,
-      "watchers": 194411,
-      "openIssues": 21797,
-      "topics": [
-        "editor",
-        "electron",
-        "microsoft",
-        "typescript",
-        "visual-studio-code"
-      ],
-      "license": "MIT",
-      "createdAt": "2015-09-03T20:23:38Z",
-      "updatedAt": "2026-12-16T15:12:00Z",
-      "pushedAt": "2026-12-16T15:12:12Z",
-      "url": "https://github.com/microsoft/vscode",
-      "homepage": "https://code.visualstudio.com",
-      "periods": {
-        "week": 194411,
-        "month": 194411,
-        "quarter": 194411,
-        "half": 194411,
-        "year": 194411
-      },
-      "growth": {
-        "week": 140,
-        "month": 1717,
-        "quarter": 3389,
-        "half": 3389,
-        "year": 3389
-      },
-      "covered": {
-        "week": 6,
-        "month": 27,
-        "quarter": 55,
-        "half": 55,
-        "year": 55
-      }
-    },
-    {
       "id": 291137,
       "fullName": "ohmyzsh/ohmyzsh",
       "owner": "ohmyzsh",
       "name": "ohmyzsh",
       "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
       "language": "Shell",
-      "stars": 191246,
-      "forks": 26857,
-      "watchers": 191246,
-      "openIssues": 80,
+      "stars": 191259,
+      "forks": 26856,
+      "watchers": 191259,
+      "openIssues": 76,
       "topics": [
         "cli",
         "cli-app",
@@ -1363,23 +1363,23 @@
       ],
       "license": "MIT",
       "createdAt": "2009-08-28T18:15:37Z",
-      "updatedAt": "2026-12-16T13:20:15Z",
-      "pushedAt": "2026-12-16T10:42:43Z",
+      "updatedAt": "2026-12-16T22:44:02Z",
+      "pushedAt": "2026-12-16T20:10:07Z",
       "url": "https://github.com/ohmyzsh/ohmyzsh",
       "homepage": "https://ohmyz.sh",
       "periods": {
-        "week": 191246,
-        "month": 191246,
-        "quarter": 191246,
-        "half": 191246,
-        "year": 191246
+        "week": 191259,
+        "month": 191259,
+        "quarter": 191259,
+        "half": 191259,
+        "year": 191259
       },
       "growth": {
-        "week": 149,
-        "month": 1135,
-        "quarter": 1751,
-        "half": 1751,
-        "year": 1751
+        "week": 162,
+        "month": 1148,
+        "quarter": 1764,
+        "half": 1764,
+        "year": 1764
       },
       "covered": {
         "week": 7,
@@ -1396,10 +1396,10 @@
       "name": "ollama",
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
-      "stars": 190362,
-      "forks": 19644,
-      "watchers": 190362,
-      "openIssues": 5208,
+      "stars": 190398,
+      "forks": 19649,
+      "watchers": 190398,
+      "openIssues": 5212,
       "topics": [
         "deepseek",
         "gemma",
@@ -1418,23 +1418,23 @@
       ],
       "license": "MIT",
       "createdAt": "2023-06-26T19:39:32Z",
-      "updatedAt": "2026-12-16T15:04:19Z",
-      "pushedAt": "2026-12-16T14:42:06Z",
+      "updatedAt": "2026-12-16T22:51:29Z",
+      "pushedAt": "2026-12-16T22:47:37Z",
       "url": "https://github.com/ollama/ollama",
       "homepage": "https://ollama.com",
       "periods": {
-        "week": 190362,
-        "month": 190362,
-        "quarter": 190362,
-        "half": 190362,
-        "year": 190362
+        "week": 190398,
+        "month": 190398,
+        "quarter": 190398,
+        "half": 190398,
+        "year": 190398
       },
       "growth": {
-        "week": 776,
-        "month": 3334,
-        "quarter": 6787,
-        "half": 6787,
-        "year": 6787
+        "week": 812,
+        "month": 3370,
+        "quarter": 6823,
+        "half": 6823,
+        "year": 6823
       },
       "covered": {
         "week": 7,
@@ -1445,77 +1445,16 @@
       }
     },
     {
-      "id": 614765452,
-      "fullName": "Significant-Gravitas/AutoGPT",
-      "owner": "Significant-Gravitas",
-      "name": "AutoGPT",
-      "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "language": "Python",
-      "stars": 188537,
-      "forks": 45779,
-      "watchers": 188537,
-      "openIssues": 803,
-      "topics": [
-        "agentic-ai",
-        "agentic-workflow",
-        "agents",
-        "ai",
-        "ai-agent-builder",
-        "ai-agents",
-        "artificial-intelligence",
-        "automation",
-        "autonomous-agents",
-        "claude",
-        "gpt",
-        "llm",
-        "mcp",
-        "mcp-client",
-        "n8n-alternative",
-        "no-code",
-        "openai",
-        "python",
-        "self-hosted",
-        "workflow-automation"
-      ],
-      "license": "NOASSERTION",
-      "createdAt": "2023-03-16T09:21:07Z",
-      "updatedAt": "2026-12-16T15:02:11Z",
-      "pushedAt": "2026-12-16T15:09:00Z",
-      "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "homepage": "https://agpt.co",
-      "periods": {
-        "week": 188537,
-        "month": 188537,
-        "quarter": 188537,
-        "half": 188537,
-        "year": 188537
-      },
-      "growth": {
-        "week": 173,
-        "month": 514,
-        "quarter": 917,
-        "half": 917,
-        "year": 917
-      },
-      "covered": {
-        "week": 8,
-        "month": 31,
-        "quarter": 59,
-        "half": 59,
-        "year": 59
-      }
-    },
-    {
       "id": 1183888342,
       "fullName": "stablyai/orca",
       "owner": "stablyai",
       "name": "orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 188135,
-      "forks": 12135,
-      "watchers": 188135,
-      "openIssues": 13856,
+      "stars": 188693,
+      "forks": 12182,
+      "watchers": 188693,
+      "openIssues": 13942,
       "topics": [
         "agent-ide",
         "ai-agents",
@@ -1540,23 +1479,23 @@
       ],
       "license": "MIT",
       "createdAt": "2026-03-17T03:28:57Z",
-      "updatedAt": "2026-12-16T15:12:19Z",
-      "pushedAt": "2026-12-16T15:10:33Z",
+      "updatedAt": "2026-12-16T22:56:45Z",
+      "pushedAt": "2026-12-16T22:56:54Z",
       "url": "https://github.com/stablyai/orca",
       "homepage": "https://orca.dev",
       "periods": {
-        "week": 188135,
-        "month": 188136,
-        "quarter": 188137,
-        "half": 188137,
-        "year": 188137
+        "week": 188693,
+        "month": 188693,
+        "quarter": 188693,
+        "half": 188693,
+        "year": 188693
       },
       "growth": {
-        "week": 22071,
-        "month": 61803,
-        "quarter": 88404,
-        "half": 88404,
-        "year": 88404
+        "week": 22629,
+        "month": 62361,
+        "quarter": 88962,
+        "half": 88962,
+        "year": 88962
       },
       "covered": {
         "week": 8,
@@ -1567,16 +1506,77 @@
       }
     },
     {
+      "id": 614765452,
+      "fullName": "Significant-Gravitas/AutoGPT",
+      "owner": "Significant-Gravitas",
+      "name": "AutoGPT",
+      "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+      "language": "Python",
+      "stars": 188545,
+      "forks": 45778,
+      "watchers": 188545,
+      "openIssues": 806,
+      "topics": [
+        "agentic-ai",
+        "agentic-workflow",
+        "agents",
+        "ai",
+        "ai-agent-builder",
+        "ai-agents",
+        "artificial-intelligence",
+        "automation",
+        "autonomous-agents",
+        "claude",
+        "gpt",
+        "llm",
+        "mcp",
+        "mcp-client",
+        "n8n-alternative",
+        "no-code",
+        "openai",
+        "python",
+        "self-hosted",
+        "workflow-automation"
+      ],
+      "license": "NOASSERTION",
+      "createdAt": "2023-03-16T09:21:07Z",
+      "updatedAt": "2026-12-16T22:51:28Z",
+      "pushedAt": "2026-12-16T22:42:42Z",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "homepage": "https://agpt.co",
+      "periods": {
+        "week": 188545,
+        "month": 188545,
+        "quarter": 188545,
+        "half": 188545,
+        "year": 188545
+      },
+      "growth": {
+        "week": 181,
+        "month": 522,
+        "quarter": 925,
+        "half": 925,
+        "year": 925
+      },
+      "covered": {
+        "week": 8,
+        "month": 31,
+        "quarter": 59,
+        "half": 59,
+        "year": 59
+      }
+    },
+    {
       "id": 31792824,
       "fullName": "flutter/flutter",
       "owner": "flutter",
       "name": "flutter",
       "description": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
       "language": "Dart",
-      "stars": 181635,
-      "forks": 31831,
-      "watchers": 181635,
-      "openIssues": 13740,
+      "stars": 181644,
+      "forks": 31830,
+      "watchers": 181644,
+      "openIssues": 13724,
       "topics": [
         "android",
         "app-framework",
@@ -1600,23 +1600,23 @@
       ],
       "license": "BSD-3-Clause",
       "createdAt": "2015-03-06T22:54:58Z",
-      "updatedAt": "2026-12-16T15:10:17Z",
-      "pushedAt": "2026-12-16T13:46:40Z",
+      "updatedAt": "2026-12-16T22:44:23Z",
+      "pushedAt": "2026-12-16T22:56:15Z",
       "url": "https://github.com/flutter/flutter",
       "homepage": "https://flutter.dev",
       "periods": {
-        "week": 181635,
-        "month": 181635,
-        "quarter": 181635,
-        "half": 181635,
-        "year": 181635
+        "week": 181644,
+        "month": 181644,
+        "quarter": 181644,
+        "half": 181644,
+        "year": 181644
       },
       "growth": {
-        "week": 62,
-        "month": 990,
-        "quarter": 2025,
-        "half": 2025,
-        "year": 2025
+        "week": 71,
+        "month": 999,
+        "quarter": 2034,
+        "half": 2034,
+        "year": 2034
       },
       "covered": {
         "week": 5,
@@ -1633,10 +1633,10 @@
       "name": "prompts.chat",
       "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
       "language": "MDX",
-      "stars": 180142,
-      "forks": 22871,
-      "watchers": 180142,
-      "openIssues": 107,
+      "stars": 180159,
+      "forks": 22872,
+      "watchers": 180159,
+      "openIssues": 106,
       "topics": [
         "ai",
         "artificial-intelligence",
@@ -1659,23 +1659,23 @@
       ],
       "license": "NOASSERTION",
       "createdAt": "2022-12-05T13:54:13Z",
-      "updatedAt": "2026-12-16T14:56:15Z",
+      "updatedAt": "2026-12-16T22:55:58Z",
       "pushedAt": "2026-12-16T08:24:02Z",
       "url": "https://github.com/f/prompts.chat",
       "homepage": "https://prompts.chat",
       "periods": {
-        "week": 180142,
-        "month": 180142,
-        "quarter": 180142,
-        "half": 180142,
-        "year": 180142
+        "week": 180159,
+        "month": 180159,
+        "quarter": 180159,
+        "half": 180159,
+        "year": 180159
       },
       "growth": {
-        "week": 604,
-        "month": 2584,
-        "quarter": 6591,
-        "half": 6591,
-        "year": 6591
+        "week": 621,
+        "month": 2601,
+        "quarter": 6608,
+        "half": 6608,
+        "year": 6608
       },
       "covered": {
         "week": 8,
@@ -1692,26 +1692,26 @@
       "name": "gitignore",
       "description": "A collection of useful .gitignore templates",
       "language": "—",
-      "stars": 176553,
-      "forks": 81897,
-      "watchers": 176553,
-      "openIssues": 24,
+      "stars": 176548,
+      "forks": 81894,
+      "watchers": 176548,
+      "openIssues": 25,
       "topics": [
         "git",
         "gitignore"
       ],
       "license": "CC0-1.0",
       "createdAt": "2010-11-08T20:17:14Z",
-      "updatedAt": "2026-12-16T14:33:31Z",
+      "updatedAt": "2026-12-16T22:51:18Z",
       "pushedAt": "2026-12-11T21:20:32Z",
       "url": "https://github.com/github/gitignore",
       "homepage": "",
       "periods": {
-        "week": 176553,
-        "month": 176553,
-        "quarter": 176553,
-        "half": 176553,
-        "year": 176553
+        "week": 176548,
+        "month": 176548,
+        "quarter": 176548,
+        "half": 176548,
+        "year": 176548
       },
       "growth": {
         "week": 62,
@@ -1736,9 +1736,9 @@
       "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
       "language": "JavaScript",
       "stars": 175204,
-      "forks": 78697,
+      "forks": 78699,
       "watchers": 175204,
-      "openIssues": 324,
+      "openIssues": 325,
       "topics": [
         "bootstrap",
         "css",
@@ -1750,7 +1750,7 @@
       ],
       "license": "MIT",
       "createdAt": "2011-07-29T21:19:00Z",
-      "updatedAt": "2026-12-16T15:05:46Z",
+      "updatedAt": "2026-12-16T22:15:07Z",
       "pushedAt": "2026-12-15T19:54:49Z",
       "url": "https://github.com/twbs/bootstrap",
       "homepage": "https://getbootstrap.com",
@@ -1783,10 +1783,10 @@
       "name": "transformers",
       "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
       "language": "Python",
-      "stars": 169906,
-      "forks": 35515,
-      "watchers": 169906,
-      "openIssues": 1201,
+      "stars": 169915,
+      "forks": 35517,
+      "watchers": 169915,
+      "openIssues": 1199,
       "topics": [
         "audio",
         "deep-learning",
@@ -1810,23 +1810,23 @@
       ],
       "license": "Apache-2.0",
       "createdAt": "2018-10-29T13:56:00Z",
-      "updatedAt": "2026-12-16T14:33:51Z",
-      "pushedAt": "2026-12-16T15:06:52Z",
+      "updatedAt": "2026-12-16T22:52:54Z",
+      "pushedAt": "2026-12-16T22:56:02Z",
       "url": "https://github.com/huggingface/transformers",
       "homepage": "https://huggingface.co/transformers",
       "periods": {
-        "week": 169906,
-        "month": 169906,
-        "quarter": 169906,
-        "half": 169906,
-        "year": 169906
+        "week": 169915,
+        "month": 169915,
+        "quarter": 169915,
+        "half": 169915,
+        "year": 169915
       },
       "growth": {
-        "week": 252,
-        "month": 1439,
-        "quarter": 2620,
-        "half": 2620,
-        "year": 2620
+        "week": 261,
+        "month": 1448,
+        "quarter": 2629,
+        "half": 2629,
+        "year": 2629
       },
       "covered": {
         "week": 7,
@@ -1843,10 +1843,10 @@
       "name": "clash-verge-rev",
       "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
       "language": "TypeScript",
-      "stars": 165099,
+      "stars": 165130,
       "forks": 11815,
-      "watchers": 165099,
-      "openIssues": 584,
+      "watchers": 165130,
+      "openIssues": 590,
       "topics": [
         "clash",
         "clash-meta",
@@ -1859,23 +1859,23 @@
       ],
       "license": "GPL-3.0",
       "createdAt": "2023-11-21T18:24:03Z",
-      "updatedAt": "2026-12-16T15:08:10Z",
-      "pushedAt": "2026-12-16T11:24:45Z",
+      "updatedAt": "2026-12-16T22:52:36Z",
+      "pushedAt": "2026-12-16T22:29:04Z",
       "url": "https://github.com/clash-verge-rev/clash-verge-rev",
       "homepage": "https://www.clashverge.dev",
       "periods": {
-        "week": 165099,
-        "month": 165099,
-        "quarter": 165099,
-        "half": 165099,
-        "year": 165099
+        "week": 165130,
+        "month": 165130,
+        "quarter": 165130,
+        "half": 165130,
+        "year": 165130
       },
       "growth": {
-        "week": 1881,
-        "month": 6520,
-        "quarter": 12605,
-        "half": 12605,
-        "year": 12605
+        "week": 1912,
+        "month": 6551,
+        "quarter": 12636,
+        "half": 12636,
+        "year": 12636
       },
       "covered": {
         "week": 8,
@@ -1892,10 +1892,10 @@
       "name": "ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
-      "stars": 164416,
-      "forks": 17251,
-      "watchers": 164416,
-      "openIssues": 96,
+      "stars": 164541,
+      "forks": 17269,
+      "watchers": 164541,
+      "openIssues": 93,
       "topics": [
         "ai-skills",
         "antigravity",
@@ -1919,23 +1919,23 @@
       ],
       "license": "MIT",
       "createdAt": "2025-11-30T11:36:31Z",
-      "updatedAt": "2026-12-16T15:10:37Z",
-      "pushedAt": "2026-12-16T10:04:44Z",
+      "updatedAt": "2026-12-16T22:52:16Z",
+      "pushedAt": "2026-12-16T22:04:40Z",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "homepage": "https://www.uupm.cc/",
       "periods": {
-        "week": 164416,
-        "month": 164416,
-        "quarter": 164417,
-        "half": 164417,
-        "year": 164417
+        "week": 164541,
+        "month": 164541,
+        "quarter": 164541,
+        "half": 164541,
+        "year": 164541
       },
       "growth": {
-        "week": 3338,
-        "month": 14464,
-        "quarter": 26888,
-        "half": 26888,
-        "year": 26888
+        "week": 3463,
+        "month": 14589,
+        "quarter": 27013,
+        "half": 27013,
+        "year": 27013
       },
       "covered": {
         "week": 8,
@@ -1952,10 +1952,10 @@
       "name": "dify",
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
       "language": "Python",
-      "stars": 163157,
-      "forks": 25855,
-      "watchers": 163157,
-      "openIssues": 1580,
+      "stars": 163170,
+      "forks": 25857,
+      "watchers": 163170,
+      "openIssues": 1577,
       "topics": [
         "agent",
         "agentic-ai",
@@ -1979,23 +1979,23 @@
       ],
       "license": "NOASSERTION",
       "createdAt": "2023-04-12T07:40:24Z",
-      "updatedAt": "2026-12-16T15:11:45Z",
-      "pushedAt": "2026-12-16T13:24:37Z",
+      "updatedAt": "2026-12-16T22:43:25Z",
+      "pushedAt": "2026-12-16T16:15:35Z",
       "url": "https://github.com/langgenius/dify",
       "homepage": "https://dify.ai",
       "periods": {
-        "week": 163157,
-        "month": 163157,
-        "quarter": 163157,
-        "half": 163157,
-        "year": 163157
+        "week": 163170,
+        "month": 163170,
+        "quarter": 163170,
+        "half": 163170,
+        "year": 163170
       },
       "growth": {
-        "week": 501,
-        "month": 1944,
-        "quarter": 4253,
-        "half": 4253,
-        "year": 4253
+        "week": 514,
+        "month": 1957,
+        "quarter": 4266,
+        "half": 4266,
+        "year": 4266
       },
       "covered": {
         "week": 8,
@@ -2012,10 +2012,10 @@
       "name": "cc-switch",
       "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
       "language": "Rust",
-      "stars": 161827,
-      "forks": 10512,
-      "watchers": 161827,
-      "openIssues": 780,
+      "stars": 161846,
+      "forks": 10513,
+      "watchers": 161846,
+      "openIssues": 783,
       "topics": [
         "ai-tools",
         "claude-code",
@@ -2039,23 +2039,23 @@
       ],
       "license": "MIT",
       "createdAt": "2025-08-04T14:16:16Z",
-      "updatedAt": "2026-12-16T15:09:36Z",
+      "updatedAt": "2026-12-16T22:50:59Z",
       "pushedAt": "2026-12-15T15:16:29Z",
       "url": "https://github.com/farion1231/cc-switch",
       "homepage": "https://ccswitch.io",
       "periods": {
-        "week": 161827,
-        "month": 161827,
-        "quarter": 161827,
-        "half": 161827,
-        "year": 161827
+        "week": 161846,
+        "month": 161846,
+        "quarter": 161846,
+        "half": 161846,
+        "year": 161846
       },
       "growth": {
-        "week": 1912,
-        "month": 7208,
-        "quarter": 15532,
-        "half": 15532,
-        "year": 15532
+        "week": 1931,
+        "month": 7227,
+        "quarter": 15551,
+        "half": 15551,
+        "year": 15551
       },
       "covered": {
         "week": 8,
@@ -2072,10 +2072,10 @@
       "name": "graphify",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
       "language": "Python",
-      "stars": 161642,
-      "forks": 15607,
-      "watchers": 161642,
-      "openIssues": 2024,
+      "stars": 161761,
+      "forks": 15620,
+      "watchers": 161761,
+      "openIssues": 2025,
       "topics": [
         "ai-agents",
         "antigravity",
@@ -2100,23 +2100,23 @@
       ],
       "license": "Apache-2.0",
       "createdAt": "2026-04-03T15:49:07Z",
-      "updatedAt": "2026-12-16T15:10:32Z",
-      "pushedAt": "2026-12-13T21:58:48Z",
+      "updatedAt": "2026-12-16T22:54:23Z",
+      "pushedAt": "2026-12-16T20:09:00Z",
       "url": "https://github.com/Graphify-Labs/graphify",
       "homepage": "graphify.com",
       "periods": {
-        "week": 161642,
-        "month": 161642,
-        "quarter": 161642,
-        "half": 161642,
-        "year": 161642
+        "week": 161761,
+        "month": 161761,
+        "quarter": 161761,
+        "half": 161761,
+        "year": 161761
       },
       "growth": {
-        "week": 3132,
-        "month": 13233,
-        "quarter": 32698,
-        "half": 32698,
-        "year": 32698
+        "week": 3251,
+        "month": 13352,
+        "quarter": 32817,
+        "half": 32817,
+        "year": 32817
       },
       "covered": {
         "week": 8,
@@ -2133,10 +2133,10 @@
       "name": "open-webui",
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
       "language": "Svelte",
-      "stars": 161229,
-      "forks": 23374,
-      "watchers": 161229,
-      "openIssues": 219,
+      "stars": 161269,
+      "forks": 23380,
+      "watchers": 161269,
+      "openIssues": 188,
       "topics": [
         "ai",
         "llm",
@@ -2156,23 +2156,23 @@
       ],
       "license": "NOASSERTION",
       "createdAt": "2023-10-06T22:08:27Z",
-      "updatedAt": "2026-12-16T15:08:23Z",
-      "pushedAt": "2026-12-16T12:11:08Z",
+      "updatedAt": "2026-12-16T22:55:25Z",
+      "pushedAt": "2026-12-16T22:25:59Z",
       "url": "https://github.com/open-webui/open-webui",
       "homepage": "https://openwebui.com",
       "periods": {
-        "week": 161229,
-        "month": 161229,
-        "quarter": 161229,
-        "half": 161229,
-        "year": 161229
+        "week": 161269,
+        "month": 161269,
+        "quarter": 161269,
+        "half": 161269,
+        "year": 161269
       },
       "growth": {
-        "week": 690,
-        "month": 2475,
-        "quarter": 5058,
-        "half": 5058,
-        "year": 5058
+        "week": 730,
+        "month": 2515,
+        "quarter": 5098,
+        "half": 5098,
+        "year": 5098
       },
       "covered": {
         "week": 8,
@@ -2189,9 +2189,9 @@
       "name": "JavaGuide",
       "description": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
       "language": "JavaScript",
-      "stars": 159901,
-      "forks": 46059,
-      "watchers": 159901,
+      "stars": 159899,
+      "forks": 46058,
+      "watchers": 159899,
       "openIssues": 23,
       "topics": [
         "agent",
@@ -2210,16 +2210,16 @@
       ],
       "license": "Apache-2.0",
       "createdAt": "2018-05-07T13:27:00Z",
-      "updatedAt": "2026-12-16T15:08:58Z",
-      "pushedAt": "2026-12-11T11:22:55Z",
+      "updatedAt": "2026-12-16T22:07:19Z",
+      "pushedAt": "2026-12-16T15:30:39Z",
       "url": "https://github.com/Snailclimb/JavaGuide",
       "homepage": "https://javaguide.cn",
       "periods": {
-        "week": 159901,
-        "month": 159901,
-        "quarter": 159901,
-        "half": 159901,
-        "year": 159901
+        "week": 159899,
+        "month": 159899,
+        "quarter": 159899,
+        "half": 159899,
+        "year": 159899
       },
       "growth": {
         "week": 73,
@@ -2243,30 +2243,30 @@
       "name": "claude-code",
       "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
       "language": "TypeScript",
-      "stars": 159461,
-      "forks": 25172,
-      "watchers": 159461,
-      "openIssues": 12348,
+      "stars": 159495,
+      "forks": 25176,
+      "watchers": 159495,
+      "openIssues": 12386,
       "topics": [],
       "license": "—",
       "createdAt": "2025-02-22T17:41:21Z",
-      "updatedAt": "2026-12-16T15:03:46Z",
-      "pushedAt": "2026-12-15T23:55:44Z",
+      "updatedAt": "2026-12-16T22:53:33Z",
+      "pushedAt": "2026-12-16T19:45:08Z",
       "url": "https://github.com/anthropics/claude-code",
       "homepage": "https://code.claude.com/docs/en/overview",
       "periods": {
-        "week": 159461,
-        "month": 159462,
-        "quarter": 159462,
-        "half": 159462,
-        "year": 159462
+        "week": 159495,
+        "month": 159495,
+        "quarter": 159495,
+        "half": 159495,
+        "year": 159495
       },
       "growth": {
-        "week": 953,
-        "month": 3669,
-        "quarter": 7214,
-        "half": 7214,
-        "year": 7214
+        "week": 987,
+        "month": 3703,
+        "quarter": 7248,
+        "half": 7248,
+        "year": 7248
       },
       "covered": {
         "week": 8,
@@ -2283,9 +2283,9 @@
       "name": "scrcpy",
       "description": "Display and control your Android device",
       "language": "C",
-      "stars": 158277,
+      "stars": 158310,
       "forks": 14555,
-      "watchers": 158277,
+      "watchers": 158310,
       "openIssues": 2977,
       "topics": [
         "android",
@@ -2301,23 +2301,23 @@
       ],
       "license": "Apache-2.0",
       "createdAt": "2017-11-21T18:00:27Z",
-      "updatedAt": "2026-12-16T14:45:02Z",
-      "pushedAt": "2026-12-14T21:45:14Z",
+      "updatedAt": "2026-12-16T22:45:20Z",
+      "pushedAt": "2026-12-16T20:44:01Z",
       "url": "https://github.com/Genymobile/scrcpy",
       "homepage": "",
       "periods": {
-        "week": 158277,
-        "month": 158277,
-        "quarter": 158277,
-        "half": 158277,
-        "year": 158277
+        "week": 158310,
+        "month": 158310,
+        "quarter": 158310,
+        "half": 158310,
+        "year": 158310
       },
       "growth": {
-        "week": 1397,
-        "month": 3369,
-        "quarter": 5738,
-        "half": 5738,
-        "year": 5738
+        "week": 1430,
+        "month": 3402,
+        "quarter": 5771,
+        "half": 5771,
+        "year": 5771
       },
       "covered": {
         "week": 8,
@@ -2334,10 +2334,10 @@
       "name": "langflow",
       "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
       "language": "Python",
-      "stars": 157327,
-      "forks": 10504,
-      "watchers": 157327,
-      "openIssues": 1483,
+      "stars": 157337,
+      "forks": 10507,
+      "watchers": 157337,
+      "openIssues": 1495,
       "topics": [
         "agents",
         "chatgpt",
@@ -2348,23 +2348,23 @@
       ],
       "license": "MIT",
       "createdAt": "2023-02-08T22:28:03Z",
-      "updatedAt": "2026-12-16T14:25:04Z",
-      "pushedAt": "2026-12-16T14:21:45Z",
+      "updatedAt": "2026-12-16T22:28:10Z",
+      "pushedAt": "2026-12-16T22:51:41Z",
       "url": "https://github.com/langflow-ai/langflow",
       "homepage": "http://www.langflow.org",
       "periods": {
-        "week": 157327,
-        "month": 157327,
-        "quarter": 157327,
-        "half": 157327,
-        "year": 157327
+        "week": 157337,
+        "month": 157337,
+        "quarter": 157337,
+        "half": 157337,
+        "year": 157337
       },
       "growth": {
-        "week": 174,
-        "month": 655,
-        "quarter": 1509,
-        "half": 1509,
-        "year": 1509
+        "week": 184,
+        "month": 665,
+        "quarter": 1519,
+        "half": 1519,
+        "year": 1519
       },
       "covered": {
         "week": 7,
@@ -2381,10 +2381,10 @@
       "name": "spec-kit",
       "description": "💫 Toolkit to help you get started with SDD or any other process!",
       "language": "Python",
-      "stars": 155827,
-      "forks": 13988,
-      "watchers": 155827,
-      "openIssues": 286,
+      "stars": 155895,
+      "forks": 13990,
+      "watchers": 155895,
+      "openIssues": 281,
       "topics": [
         "ai",
         "copilot",
@@ -2396,23 +2396,23 @@
       ],
       "license": "MIT",
       "createdAt": "2025-08-21T22:54:31Z",
-      "updatedAt": "2026-12-16T14:59:31Z",
-      "pushedAt": "2026-12-15T21:35:59Z",
+      "updatedAt": "2026-12-16T22:51:20Z",
+      "pushedAt": "2026-12-16T22:13:50Z",
       "url": "https://github.com/github/spec-kit",
       "homepage": "https://github.github.com/spec-kit/",
       "periods": {
-        "week": 155827,
-        "month": 155827,
-        "quarter": 155827,
-        "half": 155827,
-        "year": 155827
+        "week": 155895,
+        "month": 155895,
+        "quarter": 155895,
+        "half": 155895,
+        "year": 155895
       },
       "growth": {
-        "week": 1279,
-        "month": 5893,
-        "quarter": 13897,
-        "half": 13897,
-        "year": 13897
+        "week": 1347,
+        "month": 5961,
+        "quarter": 13965,
+        "half": 13965,
+        "year": 13965
       },
       "covered": {
         "week": 8,
@@ -2429,10 +2429,10 @@
       "name": "ComfyUI",
       "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
       "language": "Python",
-      "stars": 151578,
-      "forks": 18232,
-      "watchers": 151578,
-      "openIssues": 5879,
+      "stars": 151617,
+      "forks": 18243,
+      "watchers": 151617,
+      "openIssues": 5887,
       "topics": [
         "ai",
         "comfy",
@@ -2443,23 +2443,23 @@
       ],
       "license": "GPL-3.0",
       "createdAt": "2023-01-17T03:15:56Z",
-      "updatedAt": "2026-12-16T15:00:42Z",
-      "pushedAt": "2026-12-16T15:08:11Z",
+      "updatedAt": "2026-12-16T22:43:20Z",
+      "pushedAt": "2026-12-16T22:30:45Z",
       "url": "https://github.com/Comfy-Org/ComfyUI",
       "homepage": "https://www.comfy.org/",
       "periods": {
-        "week": 151578,
-        "month": 151578,
-        "quarter": 151578,
-        "half": 151578,
-        "year": 151578
+        "week": 151617,
+        "month": 151617,
+        "quarter": 151617,
+        "half": 151617,
+        "year": 151617
       },
       "growth": {
-        "week": 1075,
-        "month": 4554,
-        "quarter": 12148,
-        "half": 12148,
-        "year": 12148
+        "week": 1114,
+        "month": 4593,
+        "quarter": 12187,
+        "half": 12187,
+        "year": 12187
       },
       "covered": {
         "week": 8,
@@ -2476,10 +2476,10 @@
       "name": "langchain",
       "description": "The agent engineering platform.",
       "language": "Python",
-      "stars": 150867,
-      "forks": 25308,
-      "watchers": 150867,
-      "openIssues": 846,
+      "stars": 150879,
+      "forks": 25316,
+      "watchers": 150879,
+      "openIssues": 849,
       "topics": [
         "agents",
         "ai",
@@ -2504,23 +2504,23 @@
       ],
       "license": "MIT",
       "createdAt": "2022-10-17T02:58:36Z",
-      "updatedAt": "2026-12-16T15:00:10Z",
-      "pushedAt": "2026-12-16T08:12:36Z",
+      "updatedAt": "2026-12-16T22:11:14Z",
+      "pushedAt": "2026-12-16T22:53:23Z",
       "url": "https://github.com/langchain-ai/langchain",
       "homepage": "https://docs.langchain.com/langchain/",
       "periods": {
-        "week": 150867,
-        "month": 150867,
-        "quarter": 150867,
-        "half": 150867,
-        "year": 150867
+        "week": 150879,
+        "month": 150879,
+        "quarter": 150879,
+        "half": 150879,
+        "year": 150879
       },
       "growth": {
-        "week": 335,
-        "month": 1421,
-        "quarter": 2927,
-        "half": 2927,
-        "year": 2927
+        "week": 347,
+        "month": 1433,
+        "quarter": 2939,
+        "half": 2939,
+        "year": 2939
       },
       "covered": {
         "week": 8,
@@ -2537,10 +2537,10 @@
       "name": "MoneyPrinterTurbo",
       "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
       "language": "Python",
-      "stars": 149384,
-      "forks": 24126,
-      "watchers": 149384,
-      "openIssues": 106,
+      "stars": 149433,
+      "forks": 24134,
+      "watchers": 149433,
+      "openIssues": 107,
       "topics": [
         "ai-video-generator",
         "content-creation",
@@ -2559,23 +2559,23 @@
       ],
       "license": "MIT",
       "createdAt": "2024-03-11T02:57:34Z",
-      "updatedAt": "2026-12-16T15:01:16Z",
+      "updatedAt": "2026-12-16T22:55:57Z",
       "pushedAt": "2026-12-16T04:41:06Z",
       "url": "https://github.com/harry0703/MoneyPrinterTurbo",
       "homepage": "",
       "periods": {
-        "week": 149384,
-        "month": 149384,
-        "quarter": 149384,
-        "half": 149384,
-        "year": 149384
+        "week": 149433,
+        "month": 149433,
+        "quarter": 149433,
+        "half": 149433,
+        "year": 149433
       },
       "growth": {
-        "week": 998,
-        "month": 5573,
-        "quarter": 16289,
-        "half": 16289,
-        "year": 16289
+        "week": 1047,
+        "month": 5622,
+        "quarter": 16338,
+        "half": 16338,
+        "year": 16338
       },
       "covered": {
         "week": 8,
@@ -2592,10 +2592,10 @@
       "name": "awesome-llm-apps",
       "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
       "language": "Python",
-      "stars": 148256,
-      "forks": 21897,
-      "watchers": 148256,
-      "openIssues": 50,
+      "stars": 148278,
+      "forks": 21901,
+      "watchers": 148278,
+      "openIssues": 52,
       "topics": [
         "agents",
         "llms",
@@ -2604,23 +2604,23 @@
       ],
       "license": "Apache-2.0",
       "createdAt": "2024-04-29T05:30:25Z",
-      "updatedAt": "2026-12-16T15:10:11Z",
+      "updatedAt": "2026-12-16T22:48:14Z",
       "pushedAt": "2026-12-11T20:29:35Z",
       "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "homepage": "https://www.theunwindai.com",
       "periods": {
-        "week": 148256,
-        "month": 148256,
-        "quarter": 148256,
-        "half": 148256,
-        "year": 148256
+        "week": 148278,
+        "month": 148278,
+        "quarter": 148278,
+        "half": 148278,
+        "year": 148278
       },
       "growth": {
-        "week": 1021,
-        "month": 3523,
-        "quarter": 5952,
-        "half": 5952,
-        "year": 5952
+        "week": 1043,
+        "month": 3545,
+        "quarter": 5974,
+        "half": 5974,
+        "year": 5974
       },
       "covered": {
         "week": 8,
@@ -2637,10 +2637,10 @@
       "name": "iptv",
       "description": "Collection of publicly available IPTV channels from all over the world",
       "language": "TypeScript",
-      "stars": 146919,
+      "stars": 146941,
       "forks": 8758,
-      "watchers": 146919,
-      "openIssues": 50,
+      "watchers": 146941,
+      "openIssues": 66,
       "topics": [
         "iptv",
         "m3u",
@@ -2650,23 +2650,23 @@
       ],
       "license": "Unlicense",
       "createdAt": "2018-11-14T22:00:57Z",
-      "updatedAt": "2026-12-16T15:10:12Z",
-      "pushedAt": "2026-12-16T14:18:20Z",
+      "updatedAt": "2026-12-16T22:45:14Z",
+      "pushedAt": "2026-12-16T20:19:25Z",
       "url": "https://github.com/iptv-org/iptv",
       "homepage": "https://iptv-org.github.io",
       "periods": {
-        "week": 146919,
-        "month": 146919,
-        "quarter": 146919,
-        "half": 146919,
-        "year": 146919
+        "week": 146941,
+        "month": 146941,
+        "quarter": 146941,
+        "half": 146941,
+        "year": 146941
       },
       "growth": {
-        "week": 768,
-        "month": 2797,
-        "quarter": 5440,
-        "half": 5440,
-        "year": 5440
+        "week": 790,
+        "month": 2819,
+        "quarter": 5462,
+        "half": 5462,
+        "year": 5462
       },
       "covered": {
         "week": 8,
@@ -2683,9 +2683,9 @@
       "name": "free-for-dev",
       "description": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev",
       "language": "HTML",
-      "stars": 145685,
-      "forks": 15837,
-      "watchers": 145685,
+      "stars": 145724,
+      "forks": 15839,
+      "watchers": 145724,
       "openIssues": 13,
       "topics": [
         "awesome-list",
@@ -2693,23 +2693,23 @@
       ],
       "license": "—",
       "createdAt": "2015-03-18T21:06:26Z",
-      "updatedAt": "2026-12-16T14:57:54Z",
+      "updatedAt": "2026-12-16T22:42:37Z",
       "pushedAt": "2026-12-16T13:24:09Z",
       "url": "https://github.com/ripienaar/free-for-dev",
       "homepage": "https://free-for.dev/",
       "periods": {
-        "week": 145685,
-        "month": 145685,
-        "quarter": 145685,
-        "half": 145685,
-        "year": 145685
+        "week": 145724,
+        "month": 145724,
+        "quarter": 145724,
+        "half": 145724,
+        "year": 145724
       },
       "growth": {
-        "week": 559,
-        "month": 2753,
-        "quarter": 5876,
-        "half": 5876,
-        "year": 5876
+        "week": 598,
+        "month": 2792,
+        "quarter": 5915,
+        "half": 5915,
+        "year": 5915
       },
       "covered": {
         "week": 8,
@@ -2726,10 +2726,10 @@
       "name": "gstack",
       "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
       "language": "TypeScript",
-      "stars": 144311,
-      "forks": 21428,
-      "watchers": 144311,
-      "openIssues": 61,
+      "stars": 144388,
+      "forks": 21434,
+      "watchers": 144388,
+      "openIssues": 71,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -2739,23 +2739,23 @@
       ],
       "license": "MIT",
       "createdAt": "2026-03-11T21:22:45Z",
-      "updatedAt": "2026-12-16T15:06:03Z",
-      "pushedAt": "2026-12-16T14:36:24Z",
+      "updatedAt": "2026-12-16T22:52:36Z",
+      "pushedAt": "2026-12-16T22:48:12Z",
       "url": "https://github.com/garrytan/gstack",
       "homepage": "",
       "periods": {
-        "week": 144311,
-        "month": 144311,
-        "quarter": 144311,
-        "half": 144311,
-        "year": 144311
+        "week": 144388,
+        "month": 144388,
+        "quarter": 144388,
+        "half": 144388,
+        "year": 144388
       },
       "growth": {
-        "week": 1402,
-        "month": 3503,
-        "quarter": 8264,
-        "half": 8264,
-        "year": 8264
+        "week": 1479,
+        "month": 3580,
+        "quarter": 8341,
+        "half": 8341,
+        "year": 8341
       },
       "covered": {
         "week": 8,
@@ -2772,10 +2772,10 @@
       "name": "next.js",
       "description": "The React Framework",
       "language": "JavaScript",
-      "stars": 144047,
-      "forks": 32547,
-      "watchers": 144047,
-      "openIssues": 4241,
+      "stars": 144053,
+      "forks": 32549,
+      "watchers": 144053,
+      "openIssues": 4243,
       "topics": [
         "blog",
         "browser",
@@ -2794,23 +2794,23 @@
       ],
       "license": "MIT",
       "createdAt": "2016-10-05T23:32:51Z",
-      "updatedAt": "2026-12-16T14:52:30Z",
-      "pushedAt": "2026-12-16T15:07:04Z",
+      "updatedAt": "2026-12-16T22:04:49Z",
+      "pushedAt": "2026-12-16T22:47:35Z",
       "url": "https://github.com/vercel/next.js",
       "homepage": "https://nextjs.org",
       "periods": {
-        "week": 144047,
-        "month": 144047,
-        "quarter": 144047,
-        "half": 144047,
-        "year": 144047
+        "week": 144053,
+        "month": 144053,
+        "quarter": 144053,
+        "half": 144053,
+        "year": 144053
       },
       "growth": {
-        "week": 88,
-        "month": 822,
-        "quarter": 1690,
-        "half": 1690,
-        "year": 1690
+        "week": 94,
+        "month": 828,
+        "quarter": 1696,
+        "half": 1696,
+        "year": 1696
       },
       "covered": {
         "week": 6,
@@ -2827,10 +2827,10 @@
       "name": "PowerToys",
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
-      "stars": 142409,
-      "forks": 8777,
-      "watchers": 142409,
-      "openIssues": 6638,
+      "stars": 142424,
+      "forks": 8780,
+      "watchers": 142424,
+      "openIssues": 6636,
       "topics": [
         "advanced-paste",
         "color-picker",
@@ -2847,23 +2847,23 @@
       ],
       "license": "MIT",
       "createdAt": "2019-05-01T17:44:02Z",
-      "updatedAt": "2026-12-16T15:00:46Z",
-      "pushedAt": "2026-12-16T14:58:51Z",
+      "updatedAt": "2026-12-16T21:28:02Z",
+      "pushedAt": "2026-12-16T22:33:29Z",
       "url": "https://github.com/microsoft/PowerToys",
       "homepage": "",
       "periods": {
-        "week": 142409,
-        "month": 142409,
-        "quarter": 142409,
-        "half": 142409,
-        "year": 142409
+        "week": 142424,
+        "month": 142424,
+        "quarter": 142424,
+        "half": 142424,
+        "year": 142424
       },
       "growth": {
-        "week": 481,
-        "month": 1388,
-        "quarter": 2930,
-        "half": 2930,
-        "year": 2930
+        "week": 496,
+        "month": 1403,
+        "quarter": 2945,
+        "half": 2945,
+        "year": 2945
       },
       "covered": {
         "week": 8,
@@ -2880,9 +2880,9 @@
       "name": "awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": "—",
-      "stars": 141347,
-      "forks": 15295,
-      "watchers": 141347,
+      "stars": 141492,
+      "forks": 15309,
+      "watchers": 141492,
       "openIssues": 310,
       "topics": [
         "awesome-list",
@@ -2897,23 +2897,23 @@
       ],
       "license": "MIT",
       "createdAt": "2026-03-31T16:37:01Z",
-      "updatedAt": "2026-12-16T15:10:07Z",
+      "updatedAt": "2026-12-16T22:57:37Z",
       "pushedAt": "2026-12-11T11:18:58Z",
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "homepage": "https://getdesign.md/design-md-pro",
       "periods": {
-        "week": 141347,
-        "month": 141347,
-        "quarter": 141347,
-        "half": 141347,
-        "year": 141348
+        "week": 141492,
+        "month": 141492,
+        "quarter": 141492,
+        "half": 141492,
+        "year": 141492
       },
       "growth": {
-        "week": 3960,
-        "month": 13680,
-        "quarter": 19079,
-        "half": 19079,
-        "year": 19079
+        "week": 4105,
+        "month": 13825,
+        "quarter": 19224,
+        "half": 19224,
+        "year": 19224
       },
       "covered": {
         "week": 8,
@@ -2930,32 +2930,32 @@
       "name": "llama.cpp",
       "description": "LLM inference in C/C++",
       "language": "C++",
-      "stars": 139403,
-      "forks": 27289,
-      "watchers": 139403,
+      "stars": 139441,
+      "forks": 27307,
+      "watchers": 139441,
       "openIssues": 3172,
       "topics": [
         "ggml"
       ],
       "license": "MIT",
       "createdAt": "2023-03-10T18:58:00Z",
-      "updatedAt": "2026-12-16T15:11:53Z",
-      "pushedAt": "2026-12-16T15:07:58Z",
+      "updatedAt": "2026-12-16T22:50:16Z",
+      "pushedAt": "2026-12-16T22:56:23Z",
       "url": "https://github.com/ggml-org/llama.cpp",
       "homepage": "https://llama.app",
       "periods": {
-        "week": 139403,
-        "month": 139403,
-        "quarter": 139403,
-        "half": 139403,
-        "year": 139403
+        "week": 139441,
+        "month": 139441,
+        "quarter": 139441,
+        "half": 139441,
+        "year": 139441
       },
       "growth": {
-        "week": 1176,
-        "month": 4422,
-        "quarter": 7912,
-        "half": 7912,
-        "year": 7912
+        "week": 1214,
+        "month": 4460,
+        "quarter": 7950,
+        "half": 7950,
+        "year": 7950
       },
       "covered": {
         "week": 8,
@@ -2972,30 +2972,30 @@
       "name": "codex",
       "description": "Coding agent that runs in your terminal",
       "language": "Rust",
-      "stars": 138772,
-      "forks": 21968,
-      "watchers": 138772,
-      "openIssues": 31213,
+      "stars": 138807,
+      "forks": 21970,
+      "watchers": 138807,
+      "openIssues": 31271,
       "topics": [],
       "license": "Apache-2.0",
       "createdAt": "2025-04-13T05:37:54Z",
-      "updatedAt": "2026-12-16T15:10:25Z",
-      "pushedAt": "2026-12-16T14:49:43Z",
+      "updatedAt": "2026-12-16T21:57:28Z",
+      "pushedAt": "2026-12-16T22:55:13Z",
       "url": "https://github.com/openai/codex",
       "homepage": "",
       "periods": {
-        "week": 138772,
-        "month": 138772,
-        "quarter": 138772,
-        "half": 138772,
-        "year": 138772
+        "week": 138807,
+        "month": 138807,
+        "quarter": 138807,
+        "half": 138807,
+        "year": 138807
       },
       "growth": {
-        "week": 1128,
-        "month": 3383,
-        "quarter": 9162,
-        "half": 9162,
-        "year": 9162
+        "week": 1163,
+        "month": 3418,
+        "quarter": 9197,
+        "half": 9197,
+        "year": 9197
       },
       "covered": {
         "week": 8,
@@ -3012,10 +3012,10 @@
       "name": "go",
       "description": "The Go programming language",
       "language": "Go",
-      "stars": 138292,
-      "forks": 20007,
-      "watchers": 138292,
-      "openIssues": 10156,
+      "stars": 138303,
+      "forks": 20008,
+      "watchers": 138303,
+      "openIssues": 10152,
       "topics": [
         "go",
         "golang",
@@ -3024,23 +3024,23 @@
       ],
       "license": "BSD-3-Clause",
       "createdAt": "2014-08-19T04:33:40Z",
-      "updatedAt": "2026-12-16T14:51:24Z",
-      "pushedAt": "2026-12-16T13:15:43Z",
+      "updatedAt": "2026-12-16T22:26:43Z",
+      "pushedAt": "2026-12-16T21:38:22Z",
       "url": "https://github.com/golang/go",
       "homepage": "https://go.dev",
       "periods": {
-        "week": 138292,
-        "month": 138292,
-        "quarter": 138292,
-        "half": 138292,
-        "year": 138292
+        "week": 138303,
+        "month": 138303,
+        "quarter": 138303,
+        "half": 138303,
+        "year": 138303
       },
       "growth": {
-        "week": 58,
-        "month": 1102,
-        "quarter": 2234,
-        "half": 2234,
-        "year": 2234
+        "week": 69,
+        "month": 1113,
+        "quarter": 2245,
+        "half": 2245,
+        "year": 2245
       },
       "covered": {
         "week": 6,
@@ -3057,10 +3057,10 @@
       "name": "excalidraw",
       "description": "Virtual whiteboard for sketching hand-drawn like diagrams",
       "language": "TypeScript",
-      "stars": 137534,
-      "forks": 16626,
-      "watchers": 137534,
-      "openIssues": 3879,
+      "stars": 137552,
+      "forks": 16628,
+      "watchers": 137552,
+      "openIssues": 3885,
       "topics": [
         "canvas",
         "collaboration",
@@ -3072,23 +3072,23 @@
       ],
       "license": "MIT",
       "createdAt": "2020-01-02T01:04:43Z",
-      "updatedAt": "2026-12-16T15:01:31Z",
-      "pushedAt": "2026-12-16T09:30:42Z",
+      "updatedAt": "2026-12-16T22:09:48Z",
+      "pushedAt": "2026-12-16T18:17:23Z",
       "url": "https://github.com/excalidraw/excalidraw",
       "homepage": "https://excalidraw.com",
       "periods": {
-        "week": 137534,
-        "month": 137534,
-        "quarter": 137534,
-        "half": 137534,
-        "year": 137534
+        "week": 137552,
+        "month": 137552,
+        "quarter": 137552,
+        "half": 137552,
+        "year": 137552
       },
       "growth": {
-        "week": 418,
-        "month": 1796,
-        "quarter": 3360,
-        "half": 3360,
-        "year": 3360
+        "week": 436,
+        "month": 1814,
+        "quarter": 3378,
+        "half": 3378,
+        "year": 3378
       },
       "covered": {
         "week": 8,
@@ -3105,10 +3105,10 @@
       "name": "rustdesk",
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
-      "stars": 135761,
-      "forks": 22368,
-      "watchers": 135761,
-      "openIssues": 272,
+      "stars": 135815,
+      "forks": 22392,
+      "watchers": 135815,
+      "openIssues": 278,
       "topics": [
         "android",
         "anydesk",
@@ -3132,23 +3132,23 @@
       ],
       "license": "AGPL-3.0",
       "createdAt": "2020-09-28T15:36:08Z",
-      "updatedAt": "2026-12-16T15:12:23Z",
-      "pushedAt": "2026-12-16T15:10:26Z",
+      "updatedAt": "2026-12-16T22:51:05Z",
+      "pushedAt": "2026-12-16T15:55:50Z",
       "url": "https://github.com/rustdesk/rustdesk",
       "homepage": "https://rustdesk.com",
       "periods": {
-        "week": 135761,
-        "month": 135761,
-        "quarter": 135761,
-        "half": 135761,
-        "year": 135761
+        "week": 135815,
+        "month": 135815,
+        "quarter": 135815,
+        "half": 135815,
+        "year": 135815
       },
       "growth": {
-        "week": 1722,
-        "month": 6172,
-        "quarter": 9450,
-        "half": 9450,
-        "year": 9450
+        "week": 1776,
+        "month": 6226,
+        "quarter": 9504,
+        "half": 9504,
+        "year": 9504
       },
       "covered": {
         "week": 8,
@@ -3165,10 +3165,10 @@
       "name": "ui",
       "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
       "language": "TypeScript",
-      "stars": 130768,
-      "forks": 11438,
-      "watchers": 130768,
-      "openIssues": 1803,
+      "stars": 130792,
+      "forks": 11444,
+      "watchers": 130792,
+      "openIssues": 1807,
       "topics": [
         "ai",
         "base-ui",
@@ -3190,23 +3190,23 @@
       ],
       "license": "MIT",
       "createdAt": "2023-01-04T12:43:27Z",
-      "updatedAt": "2026-12-16T15:05:27Z",
-      "pushedAt": "2026-12-15T16:23:49Z",
+      "updatedAt": "2026-12-16T22:11:14Z",
+      "pushedAt": "2026-12-16T21:06:15Z",
       "url": "https://github.com/shadcn-ui/ui",
       "homepage": "https://ui.shadcn.com",
       "periods": {
-        "week": 130768,
-        "month": 130768,
-        "quarter": 130768,
-        "half": 130768,
-        "year": 130768
+        "week": 130792,
+        "month": 130792,
+        "quarter": 130792,
+        "half": 130792,
+        "year": 130792
       },
       "growth": {
-        "week": 570,
-        "month": 2568,
-        "quarter": 4876,
-        "half": 4876,
-        "year": 4876
+        "week": 594,
+        "month": 2592,
+        "quarter": 4900,
+        "half": 4900,
+        "year": 4900
       },
       "covered": {
         "week": 7,
@@ -3223,9 +3223,9 @@
       "name": "taste-skill",
       "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
       "language": "JavaScript",
-      "stars": 129880,
-      "forks": 8816,
-      "watchers": 129880,
+      "stars": 129997,
+      "forks": 8818,
+      "watchers": 129997,
       "openIssues": 40,
       "topics": [
         "agent-skills",
@@ -3242,23 +3242,23 @@
       ],
       "license": "MIT",
       "createdAt": "2026-02-19T21:44:05Z",
-      "updatedAt": "2026-12-16T15:10:38Z",
-      "pushedAt": "2026-12-16T14:57:41Z",
+      "updatedAt": "2026-12-16T22:48:37Z",
+      "pushedAt": "2026-12-16T16:52:03Z",
       "url": "https://github.com/Leonxlnx/taste-skill",
       "homepage": "https://tasteskill.dev",
       "periods": {
-        "week": 129880,
-        "month": 129880,
-        "quarter": 129880,
-        "half": 129880,
-        "year": 129880
+        "week": 129997,
+        "month": 129997,
+        "quarter": 129997,
+        "half": 129997,
+        "year": 129997
       },
       "growth": {
-        "week": 2788,
-        "month": 13661,
-        "quarter": 30644,
-        "half": 30644,
-        "year": 30644
+        "week": 2905,
+        "month": 13778,
+        "quarter": 30761,
+        "half": 30761,
+        "year": 30761
       },
       "covered": {
         "week": 8,
@@ -3275,10 +3275,10 @@
       "name": "VoiceStudio",
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "language": "Python",
-      "stars": 128848,
-      "forks": 14501,
-      "watchers": 128848,
-      "openIssues": 71,
+      "stars": 129019,
+      "forks": 14523,
+      "watchers": 129019,
+      "openIssues": 72,
       "topics": [
         "ai",
         "audiobook",
@@ -3302,23 +3302,23 @@
       ],
       "license": "AGPL-3.0",
       "createdAt": "2026-04-09T21:40:26Z",
-      "updatedAt": "2026-12-16T15:08:43Z",
+      "updatedAt": "2026-12-16T22:53:20Z",
       "pushedAt": "2026-12-16T12:46:49Z",
       "url": "https://github.com/debpalash/VoiceStudio",
       "homepage": "https://voicestudio.sh",
       "periods": {
-        "week": 128848,
-        "month": 128848,
-        "quarter": 128849,
-        "half": 128849,
-        "year": 128849
+        "week": 129019,
+        "month": 129019,
+        "quarter": 129019,
+        "half": 129019,
+        "year": 129019
       },
       "growth": {
-        "week": 4268,
-        "month": 17337,
-        "quarter": 22364,
-        "half": 22364,
-        "year": 22364
+        "week": 4439,
+        "month": 17508,
+        "quarter": 22535,
+        "half": 22535,
+        "year": 22535
       },
       "covered": {
         "week": 8,
@@ -3335,10 +3335,10 @@
       "name": "kubernetes",
       "description": "Production-Grade Container Scheduling and Management",
       "language": "Go",
-      "stars": 127722,
-      "forks": 44952,
-      "watchers": 127722,
-      "openIssues": 3526,
+      "stars": 127731,
+      "forks": 44953,
+      "watchers": 127731,
+      "openIssues": 3428,
       "topics": [
         "cncf",
         "containers",
@@ -3347,23 +3347,23 @@
       ],
       "license": "Apache-2.0",
       "createdAt": "2014-06-06T22:56:04Z",
-      "updatedAt": "2026-12-16T15:02:57Z",
-      "pushedAt": "2026-12-10T05:33:14Z",
+      "updatedAt": "2026-12-16T22:48:42Z",
+      "pushedAt": "2026-12-16T22:39:34Z",
       "url": "https://github.com/kubernetes/kubernetes",
       "homepage": "https://kubernetes.io",
       "periods": {
-        "week": 127722,
-        "month": 127722,
-        "quarter": 127722,
-        "half": 127722,
-        "year": 127722
+        "week": 127731,
+        "month": 127731,
+        "quarter": 127731,
+        "half": 127731,
+        "year": 127731
       },
       "growth": {
-        "week": 73,
-        "month": 1144,
-        "quarter": 2387,
-        "half": 2387,
-        "year": 2387
+        "week": 82,
+        "month": 1153,
+        "quarter": 2396,
+        "half": 2396,
+        "year": 2396
       },
       "covered": {
         "week": 6,
@@ -3380,30 +3380,30 @@
       "name": "pi",
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "language": "TypeScript",
-      "stars": 127379,
-      "forks": 16551,
-      "watchers": 127379,
-      "openIssues": 321,
+      "stars": 127410,
+      "forks": 16563,
+      "watchers": 127410,
+      "openIssues": 323,
       "topics": [],
       "license": "MIT",
       "createdAt": "2025-08-09T14:03:50Z",
-      "updatedAt": "2026-12-16T15:01:16Z",
-      "pushedAt": "2026-12-16T15:12:02Z",
+      "updatedAt": "2026-12-16T22:45:53Z",
+      "pushedAt": "2026-12-16T22:56:16Z",
       "url": "https://github.com/earendil-works/pi",
       "homepage": "",
       "periods": {
-        "week": 127379,
-        "month": 127379,
-        "quarter": 127379,
-        "half": 127379,
-        "year": 127381
+        "week": 127410,
+        "month": 127410,
+        "quarter": 127410,
+        "half": 127410,
+        "year": 127410
       },
       "growth": {
-        "week": 1154,
-        "month": 5217,
-        "quarter": 11000,
-        "half": 11000,
-        "year": 11000
+        "week": 1185,
+        "month": 5248,
+        "quarter": 11031,
+        "half": 11031,
+        "year": 11031
       },
       "covered": {
         "week": 8,
@@ -3420,10 +3420,10 @@
       "name": "impeccable",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
-      "stars": 127193,
-      "forks": 7764,
-      "watchers": 127193,
-      "openIssues": 71,
+      "stars": 127337,
+      "forks": 7785,
+      "watchers": 127337,
+      "openIssues": 73,
       "topics": [
         "agent-skills",
         "ai",
@@ -3433,23 +3433,23 @@
       ],
       "license": "Apache-2.0",
       "createdAt": "2025-11-16T01:52:04Z",
-      "updatedAt": "2026-12-16T15:05:32Z",
-      "pushedAt": "2026-12-16T06:15:49Z",
+      "updatedAt": "2026-12-16T22:49:43Z",
+      "pushedAt": "2026-12-16T22:45:27Z",
       "url": "https://github.com/pbakaus/impeccable",
       "homepage": "https://impeccable.style",
       "periods": {
-        "week": 127193,
-        "month": 127193,
-        "quarter": 127193,
-        "half": 127193,
-        "year": 127193
+        "week": 127337,
+        "month": 127337,
+        "quarter": 127337,
+        "half": 127337,
+        "year": 127337
       },
       "growth": {
-        "week": 3200,
-        "month": 16454,
-        "quarter": 23324,
-        "half": 23324,
-        "year": 23324
+        "week": 3344,
+        "month": 16598,
+        "quarter": 23468,
+        "half": 23468,
+        "year": 23468
       },
       "covered": {
         "week": 8,
@@ -3466,10 +3466,10 @@
       "name": "react-native",
       "description": "A framework for building native applications using React",
       "language": "C++",
-      "stars": 127139,
-      "forks": 25503,
-      "watchers": 127139,
-      "openIssues": 1690,
+      "stars": 127142,
+      "forks": 25501,
+      "watchers": 127142,
+      "openIssues": 1703,
       "topics": [
         "android",
         "app-framework",
@@ -3482,23 +3482,23 @@
       ],
       "license": "MIT",
       "createdAt": "2015-01-09T18:10:16Z",
-      "updatedAt": "2026-12-16T13:38:31Z",
-      "pushedAt": "2026-12-16T15:04:49Z",
+      "updatedAt": "2026-12-16T22:04:10Z",
+      "pushedAt": "2026-12-16T22:46:12Z",
       "url": "https://github.com/react/react-native",
       "homepage": "https://reactnative.dev",
       "periods": {
-        "week": 127139,
-        "month": 127139,
-        "quarter": 127139,
-        "half": 127139,
-        "year": 127139
+        "week": 127142,
+        "month": 127142,
+        "quarter": 127142,
+        "half": 127142,
+        "year": 127142
       },
       "growth": {
-        "week": 65,
-        "month": 224,
-        "quarter": 453,
-        "half": 453,
-        "year": 453
+        "week": 68,
+        "month": 227,
+        "quarter": 456,
+        "half": 456,
+        "year": 456
       },
       "covered": {
         "week": 6,
@@ -3515,10 +3515,10 @@
       "name": "caveman",
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
       "language": "Go",
-      "stars": 127028,
-      "forks": 7438,
-      "watchers": 127028,
-      "openIssues": 173,
+      "stars": 127085,
+      "forks": 7445,
+      "watchers": 127085,
+      "openIssues": 175,
       "topics": [
         "ai",
         "anthropic",
@@ -3533,23 +3533,23 @@
       ],
       "license": "Apache-2.0",
       "createdAt": "2026-04-04T10:03:00Z",
-      "updatedAt": "2026-12-16T15:10:34Z",
+      "updatedAt": "2026-12-16T22:41:30Z",
       "pushedAt": "2026-12-16T05:14:27Z",
       "url": "https://github.com/JuliusBrussee/caveman",
       "homepage": "https://docs.caveman.so/caveman",
       "periods": {
-        "week": 127028,
-        "month": 127028,
-        "quarter": 127028,
-        "half": 127028,
-        "year": 127029
+        "week": 127085,
+        "month": 127085,
+        "quarter": 127085,
+        "half": 127085,
+        "year": 127085
       },
       "growth": {
-        "week": 1428,
-        "month": 6576,
-        "quarter": 13410,
-        "half": 13410,
-        "year": 13410
+        "week": 1485,
+        "month": 6633,
+        "quarter": 13467,
+        "half": 13467,
+        "year": 13467
       },
       "covered": {
         "week": 8,
@@ -3566,10 +3566,10 @@
       "name": "TradingAgents",
       "description": "TradingAgents: Towards Agentic Finance Research",
       "language": "TypeScript",
-      "stars": 126474,
-      "forks": 24169,
-      "watchers": 126474,
-      "openIssues": 174,
+      "stars": 126501,
+      "forks": 24172,
+      "watchers": 126501,
+      "openIssues": 175,
       "topics": [
         "agent",
         "finance",
@@ -3580,23 +3580,23 @@
       ],
       "license": "Apache-2.0",
       "createdAt": "2024-12-28T03:31:08Z",
-      "updatedAt": "2026-12-16T14:50:03Z",
+      "updatedAt": "2026-12-16T22:51:03Z",
       "pushedAt": "2026-12-15T21:48:11Z",
       "url": "https://github.com/TauricResearch/TradingAgents",
       "homepage": "https://tauric.ai",
       "periods": {
-        "week": 126474,
-        "month": 126474,
-        "quarter": 126474,
-        "half": 126474,
-        "year": 126474
+        "week": 126501,
+        "month": 126501,
+        "quarter": 126501,
+        "half": 126501,
+        "year": 126501
       },
       "growth": {
-        "week": 670,
-        "month": 3760,
-        "quarter": 14407,
-        "half": 14407,
-        "year": 14407
+        "week": 697,
+        "month": 3787,
+        "quarter": 14434,
+        "half": 14434,
+        "year": 14434
       },
       "covered": {
         "week": 8,
@@ -3613,10 +3613,10 @@
       "name": "generative-ai-for-beginners",
       "description": "21 Lessons, Get Started Building with Generative AI ",
       "language": "Jupyter Notebook",
-      "stars": 125514,
+      "stars": 125532,
       "forks": 67848,
-      "watchers": 125514,
-      "openIssues": 5,
+      "watchers": 125532,
+      "openIssues": 6,
       "topics": [
         "ai",
         "azure",
@@ -3635,23 +3635,23 @@
       ],
       "license": "MIT",
       "createdAt": "2023-06-19T16:28:59Z",
-      "updatedAt": "2026-12-16T15:06:54Z",
+      "updatedAt": "2026-12-16T22:55:22Z",
       "pushedAt": "2026-12-12T07:47:11Z",
       "url": "https://github.com/microsoft/generative-ai-for-beginners",
       "homepage": "",
       "periods": {
-        "week": 125514,
-        "month": 125514,
-        "quarter": 125514,
-        "half": 125514,
-        "year": 125514
+        "week": 125532,
+        "month": 125532,
+        "quarter": 125532,
+        "half": 125532,
+        "year": 125532
       },
       "growth": {
-        "week": 426,
-        "month": 1905,
-        "quarter": 3879,
-        "half": 3879,
-        "year": 3879
+        "week": 444,
+        "month": 1923,
+        "quarter": 3897,
+        "half": 3897,
+        "year": 3897
       },
       "covered": {
         "week": 8,
@@ -3668,10 +3668,10 @@
       "name": "electron",
       "description": ":electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS",
       "language": "C++",
-      "stars": 124367,
-      "forks": 17974,
-      "watchers": 124367,
-      "openIssues": 828,
+      "stars": 124372,
+      "forks": 17975,
+      "watchers": 124372,
+      "openIssues": 825,
       "topics": [
         "c-plus-plus",
         "chrome",
@@ -3685,23 +3685,23 @@
       ],
       "license": "MIT",
       "createdAt": "2013-04-12T01:47:36Z",
-      "updatedAt": "2026-12-16T13:40:14Z",
-      "pushedAt": "2026-12-16T14:00:20Z",
+      "updatedAt": "2026-12-16T22:01:19Z",
+      "pushedAt": "2026-12-16T21:56:02Z",
       "url": "https://github.com/electron/electron",
       "homepage": "https://electronjs.org",
       "periods": {
-        "week": 124367,
-        "month": 124367,
-        "quarter": 124367,
-        "half": 124367,
-        "year": 124367
+        "week": 124372,
+        "month": 124372,
+        "quarter": 124372,
+        "half": 124372,
+        "year": 124372
       },
       "growth": {
-        "week": 77,
-        "month": 535,
-        "quarter": 1039,
-        "half": 1039,
-        "year": 1039
+        "week": 82,
+        "month": 540,
+        "quarter": 1044,
+        "half": 1044,
+        "year": 1044
       },
       "covered": {
         "week": 5,
@@ -3718,10 +3718,10 @@
       "name": "browser-use",
       "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
       "language": "Python",
-      "stars": 123670,
-      "forks": 13866,
-      "watchers": 123670,
-      "openIssues": 575,
+      "stars": 123693,
+      "forks": 13870,
+      "watchers": 123693,
+      "openIssues": 578,
       "topics": [
         "ai-agents",
         "ai-tools",
@@ -3744,23 +3744,23 @@
       ],
       "license": "MIT",
       "createdAt": "2024-10-31T16:00:56Z",
-      "updatedAt": "2026-12-16T15:03:16Z",
-      "pushedAt": "2026-12-16T10:14:47Z",
+      "updatedAt": "2026-12-16T22:39:53Z",
+      "pushedAt": "2026-12-16T19:51:26Z",
       "url": "https://github.com/browser-use/browser-use",
       "homepage": "https://browser-use.com",
       "periods": {
-        "week": 123670,
-        "month": 123670,
-        "quarter": 123670,
-        "half": 123670,
-        "year": 123670
+        "week": 123693,
+        "month": 123693,
+        "quarter": 123693,
+        "half": 123693,
+        "year": 123693
       },
       "growth": {
-        "week": 618,
-        "month": 2560,
-        "quarter": 5165,
-        "half": 5165,
-        "year": 5165
+        "week": 641,
+        "month": 2583,
+        "quarter": 5188,
+        "half": 5188,
+        "year": 5188
       },
       "covered": {
         "week": 8,
@@ -3777,9 +3777,9 @@
       "name": "sherlock",
       "description": "Hunt down social media accounts by username across social networks",
       "language": "Python",
-      "stars": 123117,
-      "forks": 13960,
-      "watchers": 123117,
+      "stars": 123165,
+      "forks": 13965,
+      "watchers": 123165,
       "openIssues": 457,
       "topics": [
         "cli",
@@ -3801,23 +3801,23 @@
       ],
       "license": "MIT",
       "createdAt": "2018-12-24T14:30:48Z",
-      "updatedAt": "2026-12-16T15:08:26Z",
+      "updatedAt": "2026-12-16T22:31:24Z",
       "pushedAt": "2026-12-16T05:12:45Z",
       "url": "https://github.com/sherlock-project/sherlock",
       "homepage": "https://sherlockproject.xyz",
       "periods": {
-        "week": 123117,
-        "month": 123117,
-        "quarter": 123117,
-        "half": 123117,
-        "year": 123117
+        "week": 123165,
+        "month": 123165,
+        "quarter": 123165,
+        "half": 123165,
+        "year": 123165
       },
       "growth": {
-        "week": 1117,
-        "month": 10648,
-        "quarter": 16345,
-        "half": 16345,
-        "year": 16345
+        "week": 1165,
+        "month": 10696,
+        "quarter": 16393,
+        "half": 16393,
+        "year": 16393
       },
       "covered": {
         "week": 8,
@@ -3834,10 +3834,10 @@
       "name": "claude-mem",
       "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
       "language": "TypeScript",
-      "stars": 123103,
-      "forks": 10802,
-      "watchers": 123103,
-      "openIssues": 138,
+      "stars": 123141,
+      "forks": 10804,
+      "watchers": 123141,
+      "openIssues": 97,
       "topics": [
         "ai",
         "ai-agents",
@@ -3862,21 +3862,21 @@
       ],
       "license": "Apache-2.0",
       "createdAt": "2025-08-31T20:50:03Z",
-      "updatedAt": "2026-12-16T15:10:51Z",
-      "pushedAt": "2026-12-16T15:09:58Z",
+      "updatedAt": "2026-12-16T22:31:43Z",
+      "pushedAt": "2026-12-16T22:52:43Z",
       "url": "https://github.com/thedotmack/claude-mem",
       "homepage": "https://claude-mem.ai",
       "periods": {
-        "week": 123103,
-        "month": 123103,
-        "quarter": 123103,
-        "half": 123103
+        "week": 123141,
+        "month": 123141,
+        "quarter": 123141,
+        "half": 123141
       },
       "growth": {
-        "week": 870,
-        "month": 5736,
-        "quarter": 20373,
-        "half": 20373,
+        "week": 908,
+        "month": 5774,
+        "quarter": 20411,
+        "half": 20411,
         "year": null
       },
       "covered": {
@@ -3894,10 +3894,10 @@
       "name": "v2rayN",
       "description": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others",
       "language": "C#",
-      "stars": 122961,
-      "forks": 16525,
-      "watchers": 122961,
-      "openIssues": 21,
+      "stars": 122983,
+      "forks": 16523,
+      "watchers": 122983,
+      "openIssues": 26,
       "topics": [
         "proxy",
         "shadowsocks",
@@ -3913,21 +3913,21 @@
       ],
       "license": "GPL-3.0",
       "createdAt": "2019-07-30T03:47:24Z",
-      "updatedAt": "2026-12-16T15:10:22Z",
-      "pushedAt": "2026-12-16T12:04:05Z",
+      "updatedAt": "2026-12-16T22:57:24Z",
+      "pushedAt": "2026-12-16T18:45:11Z",
       "url": "https://github.com/2dust/v2rayN",
       "homepage": "https://v2rayn.2dust.link",
       "periods": {
-        "week": 122961,
-        "month": 122961,
-        "quarter": 122961,
-        "half": 122961
+        "week": 122983,
+        "month": 122983,
+        "quarter": 122983,
+        "half": 122983
       },
       "growth": {
-        "week": 565,
-        "month": 2266,
-        "quarter": 4371,
-        "half": 4371,
+        "week": 587,
+        "month": 2288,
+        "quarter": 4393,
+        "half": 4393,
         "year": null
       },
       "covered": {
@@ -3945,10 +3945,10 @@
       "name": "node",
       "description": "Node.js JavaScript runtime ✨🐢🚀✨",
       "language": "JavaScript",
-      "stars": 122513,
-      "forks": 37889,
-      "watchers": 122513,
-      "openIssues": 1340,
+      "stars": 122518,
+      "forks": 37895,
+      "watchers": 122518,
+      "openIssues": 1322,
       "topics": [
         "javascript",
         "js",
@@ -3962,21 +3962,21 @@
       ],
       "license": "NOASSERTION",
       "createdAt": "2014-11-26T19:57:11Z",
-      "updatedAt": "2026-12-16T15:02:14Z",
-      "pushedAt": "2026-12-16T13:32:01Z",
+      "updatedAt": "2026-12-16T22:40:54Z",
+      "pushedAt": "2026-12-16T20:55:38Z",
       "url": "https://github.com/nodejs/node",
       "homepage": "https://nodejs.org",
       "periods": {
-        "week": 122513,
-        "month": 122513,
-        "quarter": 122513,
-        "half": 122513
+        "week": 122518,
+        "month": 122518,
+        "quarter": 122518,
+        "half": 122518
       },
       "growth": {
-        "week": 87,
-        "month": 1154,
-        "quarter": 2652,
-        "half": 2652,
+        "week": 92,
+        "month": 1159,
+        "quarter": 2657,
+        "half": 2657,
         "year": null
       },
       "covered": {
@@ -3994,10 +3994,10 @@
       "name": "paperclip",
       "description": "The open-source app everyone uses to manage agents at work",
       "language": "TypeScript",
-      "stars": 122335,
-      "forks": 20443,
-      "watchers": 122335,
-      "openIssues": 6740,
+      "stars": 122420,
+      "forks": 20458,
+      "watchers": 122420,
+      "openIssues": 6753,
       "topics": [
         "acpx",
         "agent-orchestration",
@@ -4022,19 +4022,19 @@
       ],
       "license": "MIT",
       "createdAt": "2026-03-02T15:01:51Z",
-      "updatedAt": "2026-12-16T15:08:52Z",
-      "pushedAt": "2026-12-16T15:11:51Z",
+      "updatedAt": "2026-12-16T22:55:08Z",
+      "pushedAt": "2026-12-16T22:57:18Z",
       "url": "https://github.com/paperclipai/paperclip",
       "homepage": "https://paperclip.ing",
       "periods": {
-        "week": 122335,
-        "month": 122335,
-        "quarter": 122335
+        "week": 122420,
+        "month": 122420,
+        "quarter": 122420
       },
       "growth": {
-        "week": 1886,
-        "month": 8195,
-        "quarter": 17750,
+        "week": 1971,
+        "month": 8280,
+        "quarter": 17835,
         "half": null,
         "year": null
       },
@@ -4053,10 +4053,10 @@
       "name": "godot",
       "description": "Godot Engine – Multi-platform 2D and 3D game engine",
       "language": "C++",
-      "stars": 122264,
-      "forks": 27979,
-      "watchers": 122264,
-      "openIssues": 19244,
+      "stars": 122280,
+      "forks": 27990,
+      "watchers": 122280,
+      "openIssues": 19230,
       "topics": [
         "game-development",
         "game-engine",
@@ -4068,19 +4068,19 @@
       ],
       "license": "MIT",
       "createdAt": "2014-01-04T16:05:36Z",
-      "updatedAt": "2026-12-16T15:10:33Z",
-      "pushedAt": "2026-12-16T08:27:33Z",
+      "updatedAt": "2026-12-16T22:46:28Z",
+      "pushedAt": "2026-12-16T18:38:57Z",
       "url": "https://github.com/godotengine/godot",
       "homepage": "https://godotengine.org",
       "periods": {
-        "week": 122264,
-        "month": 122264,
-        "quarter": 122264
+        "week": 122280,
+        "month": 122280,
+        "quarter": 122280
       },
       "growth": {
-        "week": 493,
-        "month": 2030,
-        "quarter": 3582,
+        "week": 509,
+        "month": 2046,
+        "quarter": 3598,
         "half": null,
         "year": null
       },
@@ -4099,9 +4099,9 @@
       "name": "immich",
       "description": "High performance self-hosted photo and video management solution.",
       "language": "TypeScript",
-      "stars": 121602,
-      "forks": 7893,
-      "watchers": 121602,
+      "stars": 121633,
+      "forks": 7895,
+      "watchers": 121633,
       "openIssues": 660,
       "topics": [
         "backup-tool",
@@ -4123,19 +4123,19 @@
       ],
       "license": "AGPL-3.0",
       "createdAt": "2022-02-03T15:56:27Z",
-      "updatedAt": "2026-12-16T14:49:39Z",
-      "pushedAt": "2026-12-16T14:51:56Z",
+      "updatedAt": "2026-12-16T22:54:47Z",
+      "pushedAt": "2026-12-16T20:51:36Z",
       "url": "https://github.com/immich-app/immich",
       "homepage": "https://immich.app",
       "periods": {
-        "week": 121602,
-        "month": 121602,
-        "quarter": 121602
+        "week": 121633,
+        "month": 121633,
+        "quarter": 121633
       },
       "growth": {
-        "week": 540,
-        "month": 2355,
-        "quarter": 4997,
+        "week": 571,
+        "month": 2386,
+        "quarter": 5028,
         "half": null,
         "year": null
       },
@@ -4154,10 +4154,10 @@
       "name": "rust",
       "description": "Empowering everyone to build reliable and efficient software.",
       "language": "Rust",
-      "stars": 121569,
-      "forks": 16547,
-      "watchers": 121569,
-      "openIssues": 12741,
+      "stars": 121586,
+      "forks": 16549,
+      "watchers": 121586,
+      "openIssues": 12733,
       "topics": [
         "compiler",
         "language",
@@ -4165,19 +4165,19 @@
       ],
       "license": "Apache-2.0",
       "createdAt": "2010-06-16T20:39:03Z",
-      "updatedAt": "2026-12-16T15:12:20Z",
-      "pushedAt": "2026-12-16T14:11:56Z",
+      "updatedAt": "2026-12-16T22:34:47Z",
+      "pushedAt": "2026-12-16T22:44:37Z",
       "url": "https://github.com/rust-lang/rust",
       "homepage": "https://www.rust-lang.org",
       "periods": {
-        "week": 121569,
-        "month": 121569,
-        "quarter": 121569
+        "week": 121586,
+        "month": 121586,
+        "quarter": 121586
       },
       "growth": {
-        "week": 245,
-        "month": 1842,
-        "quarter": 3479,
+        "week": 262,
+        "month": 1859,
+        "quarter": 3496,
         "half": null,
         "year": null
       },
@@ -4196,10 +4196,10 @@
       "name": "three.js",
       "description": "JavaScript 3D Library.",
       "language": "JavaScript",
-      "stars": 121374,
-      "forks": 37315,
-      "watchers": 121374,
-      "openIssues": 401,
+      "stars": 121405,
+      "forks": 37322,
+      "watchers": 121405,
+      "openIssues": 405,
       "topics": [
         "3d",
         "augmented-reality",
@@ -4216,19 +4216,19 @@
       ],
       "license": "MIT",
       "createdAt": "2010-03-23T18:58:01Z",
-      "updatedAt": "2026-12-16T15:06:41Z",
-      "pushedAt": "2026-12-16T15:08:37Z",
+      "updatedAt": "2026-12-16T22:26:24Z",
+      "pushedAt": "2026-12-16T22:32:54Z",
       "url": "https://github.com/mrdoob/three.js",
       "homepage": "https://threejs.org/",
       "periods": {
-        "week": 121374,
-        "month": 121374,
-        "quarter": 121374
+        "week": 121405,
+        "month": 121405,
+        "quarter": 121405
       },
       "growth": {
-        "week": 694,
-        "month": 2852,
-        "quarter": 4747,
+        "week": 725,
+        "month": 2883,
+        "quarter": 4778,
         "half": null,
         "year": null
       },
@@ -4247,9 +4247,9 @@
       "name": "Agent-Reach",
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "language": "Python",
-      "stars": 121231,
-      "forks": 11001,
-      "watchers": 121231,
+      "stars": 121380,
+      "forks": 11010,
+      "watchers": 121380,
       "openIssues": 237,
       "topics": [
         "agent-infrastructure",
@@ -4272,19 +4272,19 @@
       ],
       "license": "MIT",
       "createdAt": "2026-02-24T02:10:24Z",
-      "updatedAt": "2026-12-16T15:12:00Z",
+      "updatedAt": "2026-12-16T22:50:08Z",
       "pushedAt": "2026-12-12T07:17:28Z",
       "url": "https://github.com/Panniantong/Agent-Reach",
       "homepage": "",
       "periods": {
-        "week": 121231,
-        "month": 121231,
-        "quarter": 121231
+        "week": 121380,
+        "month": 121380,
+        "quarter": 121380
       },
       "growth": {
-        "week": 2555,
-        "month": 7311,
-        "quarter": 19624,
+        "week": 2704,
+        "month": 7460,
+        "quarter": 19773,
         "half": null,
         "year": null
       },
@@ -4303,10 +4303,10 @@
       "name": "awesome-mac",
       "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
       "language": "Swift",
-      "stars": 121088,
-      "forks": 11395,
-      "watchers": 121088,
-      "openIssues": 3090,
+      "stars": 121109,
+      "forks": 11411,
+      "watchers": 121109,
+      "openIssues": 3108,
       "topics": [
         "app",
         "apple",
@@ -4331,17 +4331,17 @@
       ],
       "license": "CC0-1.0",
       "createdAt": "2016-07-17T15:33:47Z",
-      "updatedAt": "2026-12-16T14:32:21Z",
+      "updatedAt": "2026-12-16T22:56:45Z",
       "pushedAt": "2026-12-16T11:47:15Z",
       "url": "https://github.com/jaywcjlove/awesome-mac",
       "homepage": "https://git.io/macx",
       "periods": {
-        "week": 121088,
-        "month": 121088
+        "week": 121109,
+        "month": 121109
       },
       "growth": {
-        "week": 593,
-        "month": 2483,
+        "week": 614,
+        "month": 2504,
         "quarter": null,
         "half": null,
         "year": null
@@ -4361,10 +4361,10 @@
       "name": "supabase",
       "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
       "language": "TypeScript",
-      "stars": 116032,
-      "forks": 15083,
-      "watchers": 116032,
-      "openIssues": 1500,
+      "stars": 116046,
+      "forks": 15086,
+      "watchers": 116046,
+      "openIssues": 1502,
       "topics": [
         "ai",
         "alternative",
@@ -4388,17 +4388,17 @@
       ],
       "license": "Apache-2.0",
       "createdAt": "2019-10-12T05:56:49Z",
-      "updatedAt": "2026-12-16T14:17:51Z",
-      "pushedAt": "2026-12-16T14:59:36Z",
+      "updatedAt": "2026-12-16T22:49:26Z",
+      "pushedAt": "2026-12-16T22:41:06Z",
       "url": "https://github.com/supabase/supabase",
       "homepage": "https://supabase.com",
       "periods": {
-        "week": 116032,
-        "month": 116032
+        "week": 116046,
+        "month": 116046
       },
       "growth": {
-        "week": 166,
-        "month": 1498,
+        "week": 180,
+        "month": 1512,
         "quarter": null,
         "half": null,
         "year": null
@@ -4418,9 +4418,9 @@
       "name": "d3",
       "description": "Bring data to life with SVG, Canvas and HTML. :bar_chart::chart_with_upwards_trend::tada:",
       "language": "Shell",
-      "stars": 114143,
-      "forks": 22644,
-      "watchers": 114143,
+      "stars": 114145,
+      "forks": 22643,
+      "watchers": 114145,
       "openIssues": 31,
       "topics": [
         "chart",
@@ -4432,17 +4432,17 @@
       ],
       "license": "ISC",
       "createdAt": "2010-09-27T17:22:42Z",
-      "updatedAt": "2026-12-16T12:52:03Z",
+      "updatedAt": "2026-12-16T22:00:31Z",
       "pushedAt": "2026-12-12T15:56:38Z",
       "url": "https://github.com/d3/d3",
       "homepage": "https://d3js.org",
       "periods": {
-        "week": 114143,
-        "month": 114143
+        "week": 114145,
+        "month": 114145
       },
       "growth": {
-        "week": 46,
-        "month": 231,
+        "week": 48,
+        "month": 233,
         "quarter": null,
         "half": null,
         "year": null
@@ -4462,9 +4462,9 @@
       "name": "tauri",
       "description": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
       "language": "Rust",
-      "stars": 113708,
-      "forks": 4297,
-      "watchers": 113708,
+      "stars": 113724,
+      "forks": 4296,
+      "watchers": 113724,
       "openIssues": 1507,
       "topics": [
         "app-framework",
@@ -4479,17 +4479,17 @@
       ],
       "license": "Apache-2.0",
       "createdAt": "2019-07-13T09:09:37Z",
-      "updatedAt": "2026-12-16T14:45:52Z",
-      "pushedAt": "2026-12-16T09:00:24Z",
+      "updatedAt": "2026-12-16T22:41:40Z",
+      "pushedAt": "2026-12-16T20:18:37Z",
       "url": "https://github.com/tauri-apps/tauri",
       "homepage": "https://tauri.app",
       "periods": {
-        "week": 113708,
-        "month": 113708
+        "week": 113724,
+        "month": 113724
       },
       "growth": {
-        "week": 188,
-        "month": 1314,
+        "week": 204,
+        "month": 1330,
         "quarter": null,
         "half": null,
         "year": null
@@ -4503,61 +4503,16 @@
       }
     },
     {
-      "id": 15204860,
-      "fullName": "papers-we-love/papers-we-love",
-      "owner": "papers-we-love",
-      "name": "papers-we-love",
-      "description": "Papers from the computer science community to read and discuss.",
-      "language": "Shell",
-      "stars": 112444,
-      "forks": 6487,
-      "watchers": 112444,
-      "openIssues": 4,
-      "topics": [
-        "awesome",
-        "computer-science",
-        "meetup",
-        "papers",
-        "programming",
-        "read-papers",
-        "theory"
-      ],
-      "license": "—",
-      "createdAt": "2013-12-15T14:31:41Z",
-      "updatedAt": "2026-12-16T15:01:11Z",
-      "pushedAt": "2026-12-13T21:28:57Z",
-      "url": "https://github.com/papers-we-love/papers-we-love",
-      "homepage": "http://paperswelove.org/",
-      "periods": {
-        "week": 112444,
-        "month": 112444
-      },
-      "growth": {
-        "week": 233,
-        "month": 296,
-        "quarter": null,
-        "half": null,
-        "year": null
-      },
-      "covered": {
-        "week": 8,
-        "month": 10,
-        "quarter": 0,
-        "half": 0,
-        "year": 0
-      }
-    },
-    {
       "id": 1223170290,
       "fullName": "nexu-io/open-design",
       "owner": "nexu-io",
       "name": "open-design",
       "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
       "language": "TypeScript",
-      "stars": 112440,
-      "forks": 12616,
-      "watchers": 112440,
-      "openIssues": 1622,
+      "stars": 112484,
+      "forks": 12628,
+      "watchers": 112484,
+      "openIssues": 1624,
       "topics": [
         "agent-skills",
         "ai-design",
@@ -4582,17 +4537,17 @@
       ],
       "license": "Apache-2.0",
       "createdAt": "2026-04-28T04:25:20Z",
-      "updatedAt": "2026-12-16T15:10:32Z",
-      "pushedAt": "2026-12-16T14:40:12Z",
+      "updatedAt": "2026-12-16T22:28:15Z",
+      "pushedAt": "2026-12-16T18:04:46Z",
       "url": "https://github.com/nexu-io/open-design",
       "homepage": "https://open-design.ai",
       "periods": {
-        "week": 112440,
-        "month": 112440
+        "week": 112484,
+        "month": 112484
       },
       "growth": {
-        "week": 904,
-        "month": 4680,
+        "week": 948,
+        "month": 4724,
         "quarter": null,
         "half": null,
         "year": null
@@ -4606,15 +4561,60 @@
       }
     },
     {
+      "id": 15204860,
+      "fullName": "papers-we-love/papers-we-love",
+      "owner": "papers-we-love",
+      "name": "papers-we-love",
+      "description": "Papers from the computer science community to read and discuss.",
+      "language": "Shell",
+      "stars": 112448,
+      "forks": 6487,
+      "watchers": 112448,
+      "openIssues": 4,
+      "topics": [
+        "awesome",
+        "computer-science",
+        "meetup",
+        "papers",
+        "programming",
+        "read-papers",
+        "theory"
+      ],
+      "license": "—",
+      "createdAt": "2013-12-15T14:31:41Z",
+      "updatedAt": "2026-12-16T22:38:56Z",
+      "pushedAt": "2026-12-13T21:28:57Z",
+      "url": "https://github.com/papers-we-love/papers-we-love",
+      "homepage": "http://paperswelove.org/",
+      "periods": {
+        "week": 112448,
+        "month": 112448
+      },
+      "growth": {
+        "week": 237,
+        "month": 300,
+        "quarter": null,
+        "half": null,
+        "year": null
+      },
+      "covered": {
+        "week": 8,
+        "month": 10,
+        "quarter": 0,
+        "half": 0,
+        "year": 0
+      }
+    },
+    {
       "id": 20929025,
       "fullName": "microsoft/TypeScript",
       "owner": "microsoft",
       "name": "TypeScript",
       "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output.",
       "language": "Go",
-      "stars": 112063,
-      "forks": 14347,
-      "watchers": 112063,
+      "stars": 112064,
+      "forks": 14350,
+      "watchers": 112064,
       "openIssues": 5358,
       "topics": [
         "javascript",
@@ -4624,15 +4624,15 @@
       ],
       "license": "Apache-2.0",
       "createdAt": "2014-06-17T15:28:39Z",
-      "updatedAt": "2026-12-16T15:00:06Z",
-      "pushedAt": "2026-12-16T05:39:54Z",
+      "updatedAt": "2026-12-16T22:37:07Z",
+      "pushedAt": "2026-12-16T22:52:54Z",
       "url": "https://github.com/microsoft/TypeScript",
       "homepage": "https://www.typescriptlang.org",
       "periods": {
-        "week": 112063
+        "week": 112064
       },
       "growth": {
-        "week": 63,
+        "week": 64,
         "month": null,
         "quarter": null,
         "half": null,
@@ -4653,10 +4653,10 @@
       "name": "archify",
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
-      "stars": 111319,
-      "forks": 7646,
-      "watchers": 111319,
-      "openIssues": 382,
+      "stars": 111459,
+      "forks": 7652,
+      "watchers": 111459,
+      "openIssues": 383,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -4681,15 +4681,15 @@
       ],
       "license": "Apache-2.0",
       "createdAt": "2026-04-15T05:27:37Z",
-      "updatedAt": "2026-12-16T15:09:56Z",
-      "pushedAt": "2026-12-16T15:04:07Z",
+      "updatedAt": "2026-12-16T22:55:35Z",
+      "pushedAt": "2026-12-16T21:54:09Z",
       "url": "https://github.com/tt-a1i/archify",
       "homepage": "https://archify.si",
       "periods": {
-        "week": 111319
+        "week": 111459
       },
       "growth": {
-        "week": 3851,
+        "week": 3991,
         "month": null,
         "quarter": null,
         "half": null,
@@ -4710,9 +4710,9 @@
       "name": "frp",
       "description": "A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.",
       "language": "Go",
-      "stars": 111173,
+      "stars": 111174,
       "forks": 15373,
-      "watchers": 111173,
+      "watchers": 111174,
       "openIssues": 37,
       "topics": [
         "expose",
@@ -4728,15 +4728,15 @@
       ],
       "license": "Apache-2.0",
       "createdAt": "2015-12-21T15:24:59Z",
-      "updatedAt": "2026-12-16T14:54:25Z",
+      "updatedAt": "2026-12-16T22:26:04Z",
       "pushedAt": "2026-12-15T09:16:51Z",
       "url": "https://github.com/fatedier/frp",
       "homepage": "",
       "periods": {
-        "week": 111173
+        "week": 111174
       },
       "growth": {
-        "week": 121,
+        "week": 122,
         "month": null,
         "quarter": null,
         "half": null,
@@ -4757,22 +4757,22 @@
       "name": "weekly",
       "description": "科技爱好者周刊，每周五发布",
       "language": "—",
-      "stars": 110260,
+      "stars": 110280,
       "forks": 4619,
-      "watchers": 110260,
-      "openIssues": 11717,
+      "watchers": 110280,
+      "openIssues": 11732,
       "topics": [],
       "license": "—",
       "createdAt": "2018-10-13T12:36:07Z",
-      "updatedAt": "2026-12-16T15:08:35Z",
+      "updatedAt": "2026-12-16T22:44:47Z",
       "pushedAt": "2026-12-11T00:04:12Z",
       "url": "https://github.com/ruanyf/weekly",
       "homepage": "",
       "periods": {
-        "week": 110260
+        "week": 110280
       },
       "growth": {
-        "week": 731,
+        "week": 751,
         "month": null,
         "quarter": null,
         "half": null,
@@ -4793,10 +4793,10 @@
       "name": "LLMs-from-scratch",
       "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
       "language": "Jupyter Notebook",
-      "stars": 110054,
-      "forks": 17022,
-      "watchers": 110054,
-      "openIssues": 14,
+      "stars": 110072,
+      "forks": 17025,
+      "watchers": 110072,
+      "openIssues": 12,
       "topics": [
         "ai",
         "artificial-intelligence",
@@ -4820,15 +4820,15 @@
       ],
       "license": "NOASSERTION",
       "createdAt": "2023-07-23T18:15:57Z",
-      "updatedAt": "2026-12-16T15:10:46Z",
+      "updatedAt": "2026-12-16T22:31:55Z",
       "pushedAt": "2026-12-15T15:32:30Z",
       "url": "https://github.com/rasbt/LLMs-from-scratch",
       "homepage": "https://amzn.to/4fqvn0D",
       "periods": {
-        "week": 110054
+        "week": 110072
       },
       "growth": {
-        "week": 333,
+        "week": 351,
         "month": null,
         "quarter": null,
         "half": null,
@@ -4849,10 +4849,10 @@
       "name": "gemini-cli",
       "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
       "language": "TypeScript",
-      "stars": 110033,
-      "forks": 15173,
-      "watchers": 110033,
-      "openIssues": 849,
+      "stars": 110042,
+      "forks": 15171,
+      "watchers": 110042,
+      "openIssues": 850,
       "topics": [
         "ai",
         "ai-agents",
@@ -4864,15 +4864,15 @@
       ],
       "license": "Apache-2.0",
       "createdAt": "2025-04-17T17:04:31Z",
-      "updatedAt": "2026-12-16T15:10:04Z",
-      "pushedAt": "2026-12-16T05:10:32Z",
+      "updatedAt": "2026-12-16T22:27:40Z",
+      "pushedAt": "2026-12-16T22:40:42Z",
       "url": "https://github.com/google-gemini/gemini-cli",
       "homepage": "https://geminicli.com",
       "periods": {
-        "week": 110033
+        "week": 110042
       },
       "growth": {
-        "week": 258,
+        "week": 267,
         "month": null,
         "quarter": null,
         "half": null,
@@ -4893,9 +4893,9 @@
       "name": "Scrapling",
       "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
       "language": "Python",
-      "stars": 109638,
+      "stars": 109663,
       "forks": 11562,
-      "watchers": 109638,
+      "watchers": 109663,
       "openIssues": 7,
       "topics": [
         "ai",
@@ -4921,15 +4921,15 @@
       ],
       "license": "BSD-3-Clause",
       "createdAt": "2024-10-13T20:29:53Z",
-      "updatedAt": "2026-12-16T15:08:36Z",
+      "updatedAt": "2026-12-16T22:33:42Z",
       "pushedAt": "2026-12-13T18:50:10Z",
       "url": "https://github.com/D4Vinci/Scrapling",
       "homepage": "https://scrapling.readthedocs.io/en/latest/",
       "periods": {
-        "week": 109638
+        "week": 109663
       },
       "growth": {
-        "week": 708,
+        "week": 733,
         "month": null,
         "quarter": null,
         "half": null,
@@ -4950,10 +4950,10 @@
       "name": "axios",
       "description": "Promise based HTTP client for the browser and node.js",
       "language": "JavaScript",
-      "stars": 109438,
+      "stars": 109440,
       "forks": 12661,
-      "watchers": 109438,
-      "openIssues": 152,
+      "watchers": 109440,
+      "openIssues": 156,
       "topics": [
         "hacktoberfest",
         "http-client",
@@ -4963,15 +4963,15 @@
       ],
       "license": "MIT",
       "createdAt": "2014-08-18T22:30:27Z",
-      "updatedAt": "2026-12-16T14:00:38Z",
-      "pushedAt": "2026-12-15T15:35:44Z",
+      "updatedAt": "2026-12-16T22:07:29Z",
+      "pushedAt": "2026-12-16T22:40:59Z",
       "url": "https://github.com/axios/axios",
       "homepage": "https://axios-http.com",
       "periods": {
-        "week": 109438
+        "week": 109440
       },
       "growth": {
-        "week": 62,
+        "week": 64,
         "month": null,
         "quarter": null,
         "half": null,
@@ -4992,9 +4992,9 @@
       "name": "deno",
       "description": "A modern runtime for JavaScript and TypeScript.",
       "language": "Rust",
-      "stars": 109143,
-      "forks": 6644,
-      "watchers": 109143,
+      "stars": 109145,
+      "forks": 6642,
+      "watchers": 109145,
       "openIssues": 1858,
       "topics": [
         "deno",
@@ -5004,15 +5004,15 @@
       ],
       "license": "MIT",
       "createdAt": "2018-05-15T01:34:26Z",
-      "updatedAt": "2026-12-16T12:48:26Z",
+      "updatedAt": "2026-12-16T22:09:54Z",
       "pushedAt": "2026-12-15T06:00:59Z",
       "url": "https://github.com/denoland/deno",
       "homepage": "https://deno.com",
       "periods": {
-        "week": 109143
+        "week": 109145
       },
       "growth": {
-        "week": 40,
+        "week": 42,
         "month": null,
         "quarter": null,
         "half": null,
@@ -5033,10 +5033,10 @@
       "name": "hyperframes",
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
-      "stars": 108042,
-      "forks": 10178,
-      "watchers": 108042,
-      "openIssues": 325,
+      "stars": 108487,
+      "forks": 10212,
+      "watchers": 108487,
+      "openIssues": 332,
       "topics": [
         "agent-skills",
         "ai",
@@ -5061,22 +5061,22 @@
       ],
       "license": "Apache-2.0",
       "createdAt": "2026-03-10T01:51:06Z",
-      "updatedAt": "2026-12-16T15:11:54Z",
-      "pushedAt": "2026-12-16T15:08:33Z",
+      "updatedAt": "2026-12-16T22:52:30Z",
+      "pushedAt": "2026-12-16T22:55:17Z",
       "url": "https://github.com/heygen-com/hyperframes",
       "homepage": "https://hyperframes.studio",
       "periods": {
-        "week": 108042
+        "week": 108487
       },
       "growth": {
-        "week": null,
+        "week": 445,
         "month": null,
         "quarter": null,
         "half": null,
         "year": null
       },
       "covered": {
-        "week": 0,
+        "week": 1,
         "month": 0,
         "quarter": 0,
         "half": 0,
@@ -5090,10 +5090,10 @@
       "name": "build-your-own-x",
       "description": "Master programming by recreating your favorite technologies from scratch.",
       "language": "Markdown",
-      "stars": 569511,
-      "forks": 53135,
-      "watchers": 569511,
-      "openIssues": 663,
+      "stars": 569577,
+      "forks": 53138,
+      "watchers": 569577,
+      "openIssues": 664,
       "topics": [
         "awesome-list",
         "free",
@@ -5104,22 +5104,22 @@
       ],
       "license": "—",
       "createdAt": "2018-05-09T12:03:18Z",
-      "updatedAt": "2026-12-16T15:12:25Z",
+      "updatedAt": "2026-12-16T22:49:45Z",
       "pushedAt": "2026-11-19T05:32:02Z",
       "url": "https://github.com/codecrafters-io/build-your-own-x",
       "homepage": "https://codecrafters.io",
       "periods": {
-        "month": 569511,
-        "quarter": 569511,
-        "half": 569511,
-        "year": 569511
+        "month": 569577,
+        "quarter": 569577,
+        "half": 569577,
+        "year": 569577
       },
       "growth": {
         "week": null,
-        "month": 6647,
-        "quarter": 14880,
-        "half": 14880,
-        "year": 14880
+        "month": 6713,
+        "quarter": 14946,
+        "half": 14946,
+        "year": 14946
       },
       "covered": {
         "week": 0,
@@ -5136,10 +5136,10 @@
       "name": "Python",
       "description": "All Algorithms implemented in Python",
       "language": "Python",
-      "stars": 226833,
-      "forks": 51380,
-      "watchers": 226833,
-      "openIssues": 205,
+      "stars": 226836,
+      "forks": 51382,
+      "watchers": 226836,
+      "openIssues": 204,
       "topics": [
         "algorithm",
         "algorithm-competitions",
@@ -5158,22 +5158,22 @@
       ],
       "license": "MIT",
       "createdAt": "2016-07-16T09:44:01Z",
-      "updatedAt": "2026-12-16T15:01:44Z",
+      "updatedAt": "2026-12-16T22:50:03Z",
       "pushedAt": "2026-12-08T10:48:34Z",
       "url": "https://github.com/TheAlgorithms/Python",
       "homepage": "https://thealgorithms.github.io/Python/",
       "periods": {
-        "month": 226833,
-        "quarter": 226833,
-        "half": 226833,
-        "year": 226833
+        "month": 226836,
+        "quarter": 226836,
+        "half": 226836,
+        "year": 226836
       },
       "growth": {
         "week": null,
-        "month": 684,
-        "quarter": 1447,
-        "half": 1447,
-        "year": 1447
+        "month": 687,
+        "quarter": 1450,
+        "half": 1450,
+        "year": 1450
       },
       "covered": {
         "week": 0,
@@ -5190,31 +5190,31 @@
       "name": "skills",
       "description": "Public repository for Agent Skills",
       "language": "Python",
-      "stars": 208631,
-      "forks": 24429,
-      "watchers": 208631,
+      "stars": 208723,
+      "forks": 24442,
+      "watchers": 208723,
       "openIssues": 1628,
       "topics": [
         "agent-skills"
       ],
       "license": "—",
       "createdAt": "2025-09-22T15:53:31Z",
-      "updatedAt": "2026-12-16T15:10:05Z",
+      "updatedAt": "2026-12-16T22:57:42Z",
       "pushedAt": "2026-12-04T17:29:03Z",
       "url": "https://github.com/anthropics/skills",
       "homepage": "",
       "periods": {
-        "month": 208631,
-        "quarter": 208631,
-        "half": 208631,
-        "year": 208631
+        "month": 208723,
+        "quarter": 208723,
+        "half": 208723,
+        "year": 208723
       },
       "growth": {
         "week": null,
-        "month": 13287,
-        "quarter": 26349,
-        "half": 26349,
-        "year": 26349
+        "month": 13379,
+        "quarter": 26441,
+        "half": 26441,
+        "year": 26441
       },
       "covered": {
         "week": 0,
@@ -5231,10 +5231,10 @@
       "name": "HelloGitHub",
       "description": ":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
       "language": "Python",
-      "stars": 195651,
-      "forks": 13539,
-      "watchers": 195651,
-      "openIssues": 1953,
+      "stars": 195700,
+      "forks": 13541,
+      "watchers": 195700,
+      "openIssues": 1957,
       "topics": [
         "awesome",
         "github",
@@ -5243,22 +5243,22 @@
       ],
       "license": "—",
       "createdAt": "2016-05-04T06:24:11Z",
-      "updatedAt": "2026-12-16T15:11:55Z",
+      "updatedAt": "2026-12-16T22:56:25Z",
       "pushedAt": "2026-11-27T12:50:49Z",
       "url": "https://github.com/521xueweihan/HelloGitHub",
       "homepage": "https://hellogithub.com",
       "periods": {
-        "month": 195651,
-        "quarter": 195651,
-        "half": 195651,
-        "year": 195651
+        "month": 195700,
+        "quarter": 195700,
+        "half": 195700,
+        "year": 195700
       },
       "growth": {
         "week": null,
-        "month": 6548,
-        "quarter": 12487,
-        "half": 12487,
-        "year": 12487
+        "month": 6597,
+        "quarter": 12536,
+        "half": 12536,
+        "year": 12536
       },
       "covered": {
         "week": 0,
@@ -5275,9 +5275,9 @@
       "name": "CS-Notes",
       "description": ":books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计",
       "language": "JavaScript",
-      "stars": 186702,
-      "forks": 50517,
-      "watchers": 186702,
+      "stars": 186701,
+      "forks": 50514,
+      "watchers": 186701,
       "openIssues": 179,
       "topics": [
         "algorithm",
@@ -5291,15 +5291,15 @@
       ],
       "license": "—",
       "createdAt": "2018-02-13T14:56:24Z",
-      "updatedAt": "2026-12-16T14:09:40Z",
+      "updatedAt": "2026-12-16T16:03:52Z",
       "pushedAt": "2026-11-27T19:44:25Z",
       "url": "https://github.com/CyC2018/CS-Notes",
       "homepage": "http://cyc2018.xyz",
       "periods": {
-        "month": 186702,
-        "quarter": 186702,
-        "half": 186702,
-        "year": 186702
+        "month": 186701,
+        "quarter": 186701,
+        "half": 186701,
+        "year": 186701
       },
       "growth": {
         "week": null,
@@ -5323,29 +5323,29 @@
       "name": "agency-agents",
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "language": "Shell",
-      "stars": 176370,
-      "forks": 28839,
-      "watchers": 176370,
-      "openIssues": 297,
+      "stars": 176459,
+      "forks": 28859,
+      "watchers": 176459,
+      "openIssues": 300,
       "topics": [],
       "license": "MIT",
       "createdAt": "2025-10-13T12:12:29Z",
-      "updatedAt": "2026-12-16T15:10:08Z",
+      "updatedAt": "2026-12-16T22:42:41Z",
       "pushedAt": "2026-12-03T17:06:38Z",
       "url": "https://github.com/msitarzewski/agency-agents",
       "homepage": "",
       "periods": {
-        "month": 176370,
-        "quarter": 176370,
-        "half": 176370,
-        "year": 176370
+        "month": 176459,
+        "quarter": 176459,
+        "half": 176459,
+        "year": 176459
       },
       "growth": {
         "week": null,
-        "month": 7790,
-        "quarter": 14784,
-        "half": 14784,
-        "year": 14784
+        "month": 7879,
+        "quarter": 14873,
+        "half": 14873,
+        "year": 14873
       },
       "covered": {
         "week": 0,
@@ -5362,29 +5362,29 @@
       "name": "youtube-dl",
       "description": "Command-line program to download videos from YouTube.com and other video sites",
       "language": "Python",
-      "stars": 141780,
+      "stars": 141786,
       "forks": 10684,
-      "watchers": 141780,
+      "watchers": 141786,
       "openIssues": 4092,
       "topics": [],
       "license": "Unlicense",
       "createdAt": "2010-10-31T14:35:07Z",
-      "updatedAt": "2026-12-16T14:47:21Z",
+      "updatedAt": "2026-12-16T22:37:52Z",
       "pushedAt": "2026-11-28T17:21:40Z",
       "url": "https://github.com/ytdl-org/youtube-dl",
       "homepage": "http://ytdl-org.github.io/youtube-dl/",
       "periods": {
-        "month": 141780,
-        "quarter": 141780,
-        "half": 141780,
-        "year": 141780
+        "month": 141786,
+        "quarter": 141786,
+        "half": 141786,
+        "year": 141786
       },
       "growth": {
         "week": null,
-        "month": 224,
-        "quarter": 484,
-        "half": 484,
-        "year": 484
+        "month": 230,
+        "quarter": 490,
+        "half": 490,
+        "year": 490
       },
       "covered": {
         "week": 0,
@@ -5401,9 +5401,9 @@
       "name": "hello-algo",
       "description": "《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现",
       "language": "Python",
-      "stars": 133271,
-      "forks": 15601,
-      "watchers": 133271,
+      "stars": 133275,
+      "forks": 15602,
+      "watchers": 133275,
       "openIssues": 20,
       "topics": [
         "algo",
@@ -5420,22 +5420,22 @@
       ],
       "license": "NOASSERTION",
       "createdAt": "2022-11-04T11:08:34Z",
-      "updatedAt": "2026-12-16T14:54:35Z",
+      "updatedAt": "2026-12-16T21:31:11Z",
       "pushedAt": "2026-12-01T20:38:13Z",
       "url": "https://github.com/krahets/hello-algo",
       "homepage": "https://www.hello-algo.com",
       "periods": {
-        "month": 133271,
-        "quarter": 133271,
-        "half": 133271,
-        "year": 133271
+        "month": 133275,
+        "quarter": 133275,
+        "half": 133275,
+        "year": 133275
       },
       "growth": {
         "week": null,
-        "month": 951,
-        "quarter": 2440,
-        "half": 2440,
-        "year": 2440
+        "month": 955,
+        "quarter": 2444,
+        "half": 2444,
+        "year": 2444
       },
       "covered": {
         "week": 0,
@@ -5452,9 +5452,9 @@
       "name": "30-seconds-of-code",
       "description": "Coding articles to level up your development skills",
       "language": "JavaScript",
-      "stars": 129752,
+      "stars": 129760,
       "forks": 12499,
-      "watchers": 129752,
+      "watchers": 129760,
       "openIssues": 1,
       "topics": [
         "astro",
@@ -5473,22 +5473,22 @@
       ],
       "license": "CC-BY-4.0",
       "createdAt": "2017-11-29T17:35:03Z",
-      "updatedAt": "2026-12-16T13:53:46Z",
+      "updatedAt": "2026-12-16T22:06:33Z",
       "pushedAt": "2026-12-05T17:49:28Z",
       "url": "https://github.com/Chalarangelo/30-seconds-of-code",
       "homepage": "https://30secondsofcode.org/",
       "periods": {
-        "month": 129752,
-        "quarter": 129752,
-        "half": 129752,
-        "year": 129752
+        "month": 129760,
+        "quarter": 129760,
+        "half": 129760,
+        "year": 129760
       },
       "growth": {
         "week": null,
-        "month": 247,
-        "quarter": 520,
-        "half": 520,
-        "year": 520
+        "month": 255,
+        "quarter": 528,
+        "half": 528,
+        "year": 528
       },
       "covered": {
         "week": 0,
@@ -5505,10 +5505,10 @@
       "name": "agent-skills",
       "description": "Production-grade engineering skills for AI coding agents.",
       "language": "JavaScript",
-      "stars": 125223,
-      "forks": 13057,
-      "watchers": 125223,
-      "openIssues": 133,
+      "stars": 125300,
+      "forks": 13066,
+      "watchers": 125300,
+      "openIssues": 136,
       "topics": [
         "agent-skills",
         "antigravity",
@@ -5519,22 +5519,22 @@
       ],
       "license": "MIT",
       "createdAt": "2026-02-15T20:20:26Z",
-      "updatedAt": "2026-12-16T15:03:46Z",
+      "updatedAt": "2026-12-16T22:44:05Z",
       "pushedAt": "2026-12-03T05:46:19Z",
       "url": "https://github.com/addyosmani/agent-skills",
       "homepage": "https://skills.addy.ie",
       "periods": {
-        "month": 125223,
-        "quarter": 125223,
-        "half": 125223,
-        "year": 125223
+        "month": 125300,
+        "quarter": 125300,
+        "half": 125300,
+        "year": 125300
       },
       "growth": {
         "week": null,
-        "month": 7287,
-        "quarter": 16691,
-        "half": 16691,
-        "year": 16691
+        "month": 7364,
+        "quarter": 16768,
+        "half": 16768,
+        "year": 16768
       },
       "covered": {
         "week": 0,
@@ -5551,9 +5551,9 @@
       "name": "coding-interview-university",
       "description": "A complete computer science study plan to become a software engineer.",
       "language": "—",
-      "stars": 365790,
-      "forks": 85219,
-      "watchers": 365790,
+      "stars": 365807,
+      "forks": 85222,
+      "watchers": 365807,
       "openIssues": 30,
       "topics": [
         "algorithm",
@@ -5571,21 +5571,21 @@
       ],
       "license": "CC-BY-SA-4.0",
       "createdAt": "2016-06-06T02:34:12Z",
-      "updatedAt": "2026-12-16T14:56:20Z",
+      "updatedAt": "2026-12-16T22:41:45Z",
       "pushedAt": "2026-11-07T16:03:02Z",
       "url": "https://github.com/jwasham/coding-interview-university",
       "homepage": "",
       "periods": {
-        "quarter": 365790,
-        "half": 365790,
-        "year": 365791
+        "quarter": 365807,
+        "half": 365807,
+        "year": 365807
       },
       "growth": {
         "week": null,
         "month": null,
-        "quarter": 1777,
-        "half": 1777,
-        "year": 1777
+        "quarter": 1794,
+        "half": 1794,
+        "year": 1794
       },
       "covered": {
         "week": 0,
@@ -5602,9 +5602,9 @@
       "name": "Microsoft-Activation-Scripts",
       "description": "Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting.",
       "language": "Batchfile",
-      "stars": 203520,
-      "forks": 19100,
-      "watchers": 203520,
+      "stars": 203559,
+      "forks": 19102,
+      "watchers": 203559,
       "openIssues": 13,
       "topics": [
         "activator",
@@ -5626,21 +5626,21 @@
       ],
       "license": "GPL-3.0",
       "createdAt": "2020-01-12T23:03:34Z",
-      "updatedAt": "2026-12-16T15:07:18Z",
+      "updatedAt": "2026-12-16T22:56:52Z",
       "pushedAt": "2026-11-11T14:30:12Z",
       "url": "https://github.com/massgravel/Microsoft-Activation-Scripts",
       "homepage": "https://massgrave.dev",
       "periods": {
-        "quarter": 203520,
-        "half": 203520,
-        "year": 203520
+        "quarter": 203559,
+        "half": 203559,
+        "year": 203559
       },
       "growth": {
         "week": null,
         "month": null,
-        "quarter": 8456,
-        "half": 8456,
-        "year": 8456
+        "quarter": 8495,
+        "half": 8495,
+        "year": 8495
       },
       "covered": {
         "week": 0,
@@ -5657,9 +5657,9 @@
       "name": "You-Dont-Know-JS",
       "description": "A book series (2 published editions) on the JS language.",
       "language": "—",
-      "stars": 184853,
-      "forks": 33249,
-      "watchers": 184853,
+      "stars": 184852,
+      "forks": 33247,
+      "watchers": 184852,
       "openIssues": 2,
       "topics": [
         "async",
@@ -5678,14 +5678,14 @@
       ],
       "license": "NOASSERTION",
       "createdAt": "2013-11-16T02:37:24Z",
-      "updatedAt": "2026-12-16T14:40:33Z",
+      "updatedAt": "2026-12-16T22:01:41Z",
       "pushedAt": "2026-10-31T16:14:40Z",
       "url": "https://github.com/getify/You-Dont-Know-JS",
       "homepage": "https://www.amazon.com/dp/B085XXCJ7X",
       "periods": {
-        "quarter": 184853,
-        "half": 184853,
-        "year": 184853
+        "quarter": 184852,
+        "half": 184852,
+        "year": 184852
       },
       "growth": {
         "week": null,
@@ -5709,9 +5709,9 @@
       "name": "system-prompts-and-models-of-ai-tools",
       "description": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models",
       "language": "—",
-      "stars": 145189,
-      "forks": 34563,
-      "watchers": 145189,
+      "stars": 145199,
+      "forks": 34560,
+      "watchers": 145199,
       "openIssues": 157,
       "topics": [
         "ai",
@@ -5737,21 +5737,21 @@
       ],
       "license": "GPL-3.0",
       "createdAt": "2025-03-05T16:38:29Z",
-      "updatedAt": "2026-12-16T15:12:14Z",
+      "updatedAt": "2026-12-16T22:44:35Z",
       "pushedAt": "2026-10-12T15:19:01Z",
       "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
       "homepage": "",
       "periods": {
-        "quarter": 145189,
-        "half": 145189,
-        "year": 145189
+        "quarter": 145199,
+        "half": 145199,
+        "year": 145199
       },
       "growth": {
         "week": null,
         "month": null,
-        "quarter": 1113,
-        "half": 1113,
-        "year": 1113
+        "quarter": 1123,
+        "half": 1123,
+        "year": 1123
       },
       "covered": {
         "week": 0,
@@ -5768,9 +5768,9 @@
       "name": "fucking-algorithm",
       "description": "Crack LeetCode, not only how, but also why. ",
       "language": "Markdown",
-      "stars": 136150,
+      "stars": 136151,
       "forks": 23460,
-      "watchers": 136150,
+      "watchers": 136151,
       "openIssues": 0,
       "topics": [
         "algorithms",
@@ -5784,21 +5784,21 @@
       ],
       "license": "—",
       "createdAt": "2020-02-19T09:01:23Z",
-      "updatedAt": "2026-12-16T15:02:02Z",
+      "updatedAt": "2026-12-16T22:13:56Z",
       "pushedAt": "2026-10-18T11:43:51Z",
       "url": "https://github.com/labuladong/fucking-algorithm",
       "homepage": "https://labuladong.online/",
       "periods": {
-        "quarter": 136150,
-        "half": 136150,
-        "year": 136150
+        "quarter": 136151,
+        "half": 136151,
+        "year": 136151
       },
       "growth": {
         "week": null,
         "month": null,
-        "quarter": 277,
-        "half": 277,
-        "year": 277
+        "quarter": 278,
+        "half": 278,
+        "year": 278
       },
       "covered": {
         "week": 0,
@@ -5815,9 +5815,9 @@
       "name": "Awesome-Hacking",
       "description": "A collection of various awesome lists for hackers, pentesters and security researchers",
       "language": "—",
-      "stars": 128349,
+      "stars": 128385,
       "forks": 11172,
-      "watchers": 128349,
+      "watchers": 128385,
       "openIssues": 55,
       "topics": [
         "android",
@@ -5832,21 +5832,21 @@
       ],
       "license": "CC0-1.0",
       "createdAt": "2016-03-30T15:47:10Z",
-      "updatedAt": "2026-12-16T14:47:40Z",
+      "updatedAt": "2026-12-16T22:56:34Z",
       "pushedAt": "2026-10-27T01:45:58Z",
       "url": "https://github.com/Hack-with-Github/Awesome-Hacking",
       "homepage": "",
       "periods": {
-        "quarter": 128349,
-        "half": 128349,
-        "year": 128349
+        "quarter": 128385,
+        "half": 128385,
+        "year": 128385
       },
       "growth": {
         "week": null,
         "month": null,
-        "quarter": 5251,
-        "half": 5251,
-        "year": 5251
+        "quarter": 5287,
+        "half": 5287,
+        "year": 5287
       },
       "covered": {
         "week": 0,
@@ -5863,9 +5863,9 @@
       "name": "awesome",
       "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
       "language": "—",
-      "stars": 553594,
-      "forks": 39107,
-      "watchers": 553594,
+      "stars": 553760,
+      "forks": 39119,
+      "watchers": 553760,
       "openIssues": 102,
       "topics": [
         "awesome",
@@ -5876,20 +5876,20 @@
       ],
       "license": "CC0-1.0",
       "createdAt": "2014-07-11T13:42:37Z",
-      "updatedAt": "2026-12-16T15:12:24Z",
+      "updatedAt": "2026-12-16T22:55:15Z",
       "pushedAt": "2026-09-02T02:10:47Z",
       "url": "https://github.com/sindresorhus/awesome",
       "homepage": "",
       "periods": {
-        "half": 553594,
-        "year": 553594
+        "half": 553760,
+        "year": 553760
       },
       "growth": {
         "week": null,
         "month": null,
         "quarter": null,
-        "half": 32094,
-        "year": 32094
+        "half": 32260,
+        "year": 32260
       },
       "covered": {
         "week": 0,
@@ -5906,9 +5906,9 @@
       "name": "system-design-primer",
       "description": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
       "language": "Python",
-      "stars": 380577,
-      "forks": 59541,
-      "watchers": 380577,
+      "stars": 380613,
+      "forks": 59540,
+      "watchers": 380613,
       "openIssues": 658,
       "topics": [
         "design",
@@ -5927,20 +5927,20 @@
       ],
       "license": "NOASSERTION",
       "createdAt": "2017-02-26T16:15:28Z",
-      "updatedAt": "2026-12-16T14:57:13Z",
+      "updatedAt": "2026-12-16T22:57:40Z",
       "pushedAt": "2026-09-15T01:10:09Z",
       "url": "https://github.com/donnemartin/system-design-primer",
       "homepage": "",
       "periods": {
-        "half": 380577,
-        "year": 380577
+        "half": 380613,
+        "year": 380613
       },
       "growth": {
         "week": null,
         "month": null,
         "quarter": null,
-        "half": 6719,
-        "year": 6719
+        "half": 6755,
+        "year": 6755
       },
       "covered": {
         "week": 0,
@@ -5957,9 +5957,9 @@
       "name": "FreeDomain",
       "description": "Free domain registration and practical DNS learning resources for everyone.",
       "language": "Markdown",
-      "stars": 211364,
-      "forks": 4741,
-      "watchers": 211364,
+      "stars": 211384,
+      "forks": 4739,
+      "watchers": 211384,
       "openIssues": 47,
       "topics": [
         "digitalplat",
@@ -5980,20 +5980,20 @@
       ],
       "license": "AGPL-3.0",
       "createdAt": "2024-05-30T13:23:00Z",
-      "updatedAt": "2026-12-16T15:02:29Z",
+      "updatedAt": "2026-12-16T22:43:25Z",
       "pushedAt": "2026-08-12T10:36:46Z",
       "url": "https://github.com/DigitalPlatDev/FreeDomain",
       "homepage": "https://dashboard.digitalplat.org",
       "periods": {
-        "half": 211364,
-        "year": 211364
+        "half": 211384,
+        "year": 211384
       },
       "growth": {
         "week": null,
         "month": null,
         "quarter": null,
-        "half": 6405,
-        "year": 6405
+        "half": 6425,
+        "year": 6425
       },
       "covered": {
         "week": 0,
@@ -6010,9 +6010,9 @@
       "name": "javascript-algorithms",
       "description": "📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
       "language": "JavaScript",
-      "stars": 196773,
-      "forks": 30940,
-      "watchers": 196773,
+      "stars": 196774,
+      "forks": 30939,
+      "watchers": 196774,
       "openIssues": 447,
       "topics": [
         "algorithm",
@@ -6026,20 +6026,20 @@
       ],
       "license": "MIT",
       "createdAt": "2018-03-24T07:47:04Z",
-      "updatedAt": "2026-12-16T15:12:30Z",
+      "updatedAt": "2026-12-16T22:08:41Z",
       "pushedAt": "2026-07-26T02:43:08Z",
       "url": "https://github.com/trekhleb/javascript-algorithms",
       "homepage": "",
       "periods": {
-        "half": 196773,
-        "year": 196773
+        "half": 196774,
+        "year": 196774
       },
       "growth": {
         "week": null,
         "month": null,
         "quarter": null,
-        "half": 233,
-        "year": 233
+        "half": 234,
+        "year": 234
       },
       "covered": {
         "week": 0,
@@ -6056,20 +6056,20 @@
       "name": "Python-100-Days",
       "description": "Python - 100天从新手到大师",
       "language": "Jupyter Notebook",
-      "stars": 188216,
-      "forks": 55598,
-      "watchers": 188216,
-      "openIssues": 721,
+      "stars": 188215,
+      "forks": 55597,
+      "watchers": 188215,
+      "openIssues": 723,
       "topics": [],
       "license": "—",
       "createdAt": "2018-03-01T16:05:52Z",
-      "updatedAt": "2026-12-16T15:03:52Z",
+      "updatedAt": "2026-12-16T22:08:17Z",
       "pushedAt": "2026-07-29T15:18:29Z",
       "url": "https://github.com/jackfrued/Python-100-Days",
       "homepage": "",
       "periods": {
-        "half": 188216,
-        "year": 188216
+        "half": 188215,
+        "year": 188215
       },
       "growth": {
         "week": null,
@@ -6093,9 +6093,9 @@
       "name": "tech-interview-handbook",
       "description": "Curated coding interview preparation materials for busy software engineers",
       "language": "TypeScript",
-      "stars": 143995,
-      "forks": 16918,
-      "watchers": 143995,
+      "stars": 144003,
+      "forks": 16920,
+      "watchers": 144003,
       "openIssues": 39,
       "topics": [
         "algorithm",
@@ -6111,20 +6111,20 @@
       ],
       "license": "MIT",
       "createdAt": "2016-07-05T05:00:48Z",
-      "updatedAt": "2026-12-16T14:56:57Z",
+      "updatedAt": "2026-12-16T22:38:51Z",
       "pushedAt": "2026-08-07T12:06:42Z",
       "url": "https://github.com/yangshun/tech-interview-handbook",
       "homepage": "https://www.techinterviewhandbook.org",
       "periods": {
-        "half": 143995,
-        "year": 143995
+        "half": 144003,
+        "year": 144003
       },
       "growth": {
         "week": null,
         "month": null,
         "quarter": null,
-        "half": 947,
-        "year": 947
+        "half": 955,
+        "year": 955
       },
       "covered": {
         "week": 0,
@@ -6141,26 +6141,26 @@
       "name": "andrej-karpathy-skills",
       "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
       "language": "—",
-      "stars": 241511,
-      "forks": 24033,
-      "watchers": 241511,
+      "stars": 241578,
+      "forks": 24041,
+      "watchers": 241578,
       "openIssues": 141,
       "topics": [],
       "license": "—",
       "createdAt": "2026-01-27T03:53:13Z",
-      "updatedAt": "2026-12-16T14:59:56Z",
+      "updatedAt": "2026-12-16T22:51:37Z",
       "pushedAt": "2026-04-20T10:05:04Z",
       "url": "https://github.com/multica-ai/andrej-karpathy-skills",
       "homepage": "",
       "periods": {
-        "year": 241511
+        "year": 241578
       },
       "growth": {
         "week": null,
         "month": null,
         "quarter": null,
         "half": null,
-        "year": 20247
+        "year": 20314
       },
       "covered": {
         "week": 0,
@@ -6177,9 +6177,9 @@
       "name": "stable-diffusion-webui",
       "description": "Stable Diffusion web UI",
       "language": "Python",
-      "stars": 165427,
-      "forks": 30758,
-      "watchers": 165427,
+      "stars": 165433,
+      "forks": 30759,
+      "watchers": 165433,
       "openIssues": 2512,
       "topics": [
         "ai",
@@ -6201,26 +6201,26 @@
       ],
       "license": "AGPL-3.0",
       "createdAt": "2022-08-22T14:05:26Z",
-      "updatedAt": "2026-12-16T14:54:20Z",
+      "updatedAt": "2026-12-16T22:00:48Z",
       "pushedAt": "2026-03-02T07:00:53Z",
       "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
       "homepage": "",
       "periods": {
-        "year": 165427
+        "year": 165433
       },
       "growth": {
         "week": null,
         "month": null,
         "quarter": null,
         "half": null,
-        "year": 486
+        "year": 492
       },
       "covered": {
         "week": 0,
         "month": 0,
         "quarter": 0,
         "half": 0,
-        "year": 50
+        "year": 51
       }
     },
     {
@@ -6230,10 +6230,10 @@
       "name": "javascript",
       "description": "JavaScript Style Guide",
       "language": "JavaScript",
-      "stars": 148015,
-      "forks": 26439,
-      "watchers": 148015,
-      "openIssues": 170,
+      "stars": 148014,
+      "forks": 26440,
+      "watchers": 148014,
+      "openIssues": 172,
       "topics": [
         "arrow-functions",
         "es2015",
@@ -6252,12 +6252,12 @@
       ],
       "license": "MIT",
       "createdAt": "2012-11-01T23:13:50Z",
-      "updatedAt": "2026-12-16T13:35:46Z",
+      "updatedAt": "2026-12-16T22:01:06Z",
       "pushedAt": "2026-04-16T19:24:09Z",
       "url": "https://github.com/airbnb/javascript",
       "homepage": "",
       "periods": {
-        "year": 148015
+        "year": 148014
       },
       "growth": {
         "week": null,
@@ -6511,7 +6511,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 231
+        "delta": 284
       }
     ],
     "freeCodeCamp/freeCodeCamp": [
@@ -6745,7 +6745,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 44
+        "delta": 58
       }
     ],
     "EbookFoundation/free-programming-books": [
@@ -6983,7 +6983,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 59
+        "delta": 80
       }
     ],
     "openclaw/openclaw": [
@@ -7221,7 +7221,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 111
+        "delta": 134
       }
     ],
     "nilbuild/developer-roadmap": [
@@ -7459,7 +7459,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 74
+        "delta": 97
       }
     ],
     "morluto/rea": [
@@ -7697,7 +7697,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 1718
+        "delta": 2035
       }
     ],
     "vinta/awesome-python": [
@@ -7935,7 +7935,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 288
+        "delta": 344
       }
     ],
     "awesome-selfhosted/awesome-selfhosted": [
@@ -8173,7 +8173,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 448
+        "delta": 559
       }
     ],
     "mattpocock/skills": [
@@ -8411,7 +8411,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 1827
+        "delta": 2151
       }
     ],
     "practical-tutorials/project-based-learning": [
@@ -8649,7 +8649,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 101
+        "delta": 159
       }
     ],
     "affaan-m/ECC": [
@@ -8887,7 +8887,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 790
+        "delta": 924
       }
     ],
     "NousResearch/hermes-agent": [
@@ -9125,7 +9125,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 1024
+        "delta": 1130
       }
     ],
     "deepseek-ai/deepseek-harness": [
@@ -9363,7 +9363,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 730
+        "delta": 859
       }
     ],
     "torvalds/linux": [
@@ -9589,7 +9589,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 76
+        "delta": 105
       }
     ],
     "react/react": [
@@ -9811,7 +9811,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 14
+        "delta": 25
       }
     ],
     "TheAlgorithms/Python": [
@@ -10049,7 +10049,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 20
+        "delta": 23
       }
     ],
     "anomalyco/opencode": [
@@ -10287,7 +10287,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 373
+        "delta": 459
       }
     ],
     "n8n-io/n8n": [
@@ -10525,7 +10525,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 141
+        "delta": 177
       }
     ],
     "tensorflow/tensorflow": [
@@ -10739,7 +10739,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 14
+        "delta": 27
       }
     ],
     "massgravel/Microsoft-Activation-Scripts": [
@@ -10977,7 +10977,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 209
+        "delta": 248
       }
     ],
     "ultraworkers/claw-code": [
@@ -11333,7 +11333,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 19
+        "delta": 34
       }
     ],
     "firecrawl/firecrawl": [
@@ -11571,7 +11571,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 522
+        "delta": 644
       }
     ],
     "ohmyzsh/ohmyzsh": [
@@ -11797,7 +11797,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 30
+        "delta": 43
       }
     ],
     "avelino/awesome-go": [
@@ -12035,7 +12035,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 248
+        "delta": 313
       }
     ],
     "Significant-Gravitas/AutoGPT": [
@@ -12273,7 +12273,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 19
+        "delta": 27
       }
     ],
     "ollama/ollama": [
@@ -12507,7 +12507,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 174
+        "delta": 210
       }
     ],
     "flutter/flutter": [
@@ -12725,7 +12725,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 15
+        "delta": 24
       }
     ],
     "twbs/bootstrap": [
@@ -13189,7 +13189,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 88
+        "delta": 105
       }
     ],
     "huggingface/transformers": [
@@ -13423,7 +13423,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 70
+        "delta": 79
       }
     ],
     "DietrichGebert/ponytail": [
@@ -13661,7 +13661,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 1132
+        "delta": 1366
       }
     ],
     "msitarzewski/agency-agents": [
@@ -13899,7 +13899,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 801
+        "delta": 890
       }
     ],
     "Snailclimb/JavaGuide": [
@@ -14375,7 +14375,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 73
+        "delta": 86
       }
     ],
     "open-webui/open-webui": [
@@ -14613,7 +14613,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 138
+        "delta": 178
       }
     ],
     "langflow-ai/langflow": [
@@ -14847,7 +14847,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 47
+        "delta": 57
       }
     ],
     "Genymobile/scrcpy": [
@@ -15085,7 +15085,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 344
+        "delta": 377
       }
     ],
     "clash-verge-rev/clash-verge-rev": [
@@ -15323,7 +15323,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 547
+        "delta": 578
       }
     ],
     "anthropics/claude-code": [
@@ -15561,7 +15561,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 159
+        "delta": 193
       }
     ],
     "langchain-ai/langchain": [
@@ -15795,7 +15795,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 55
+        "delta": 67
       }
     ],
     "farion1231/cc-switch": [
@@ -16033,7 +16033,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 494
+        "delta": 513
       }
     ],
     "x1xhlol/system-prompts-and-models-of-ai-tools": [
@@ -16271,7 +16271,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 19
+        "delta": 29
       }
     ],
     "vercel/next.js": [
@@ -16497,7 +16497,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 24
+        "delta": 30
       }
     ],
     "Shubhamsaboo/awesome-llm-apps": [
@@ -16735,7 +16735,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 143
+        "delta": 165
       }
     ],
     "github/spec-kit": [
@@ -16973,7 +16973,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 249
+        "delta": 317
       }
     ],
     "iptv-org/iptv": [
@@ -17211,7 +17211,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 117
+        "delta": 139
       }
     ],
     "ripienaar/free-for-dev": [
@@ -17449,7 +17449,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 112
+        "delta": 151
       }
     ],
     "microsoft/PowerToys": [
@@ -17687,7 +17687,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 133
+        "delta": 148
       }
     ],
     "golang/go": [
@@ -17905,7 +17905,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 12
+        "delta": 23
       }
     ],
     "Comfy-Org/ComfyUI": [
@@ -18143,7 +18143,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 214
+        "delta": 253
       }
     ],
     "nextlevelbuilder/ui-ux-pro-max-skill": [
@@ -18381,7 +18381,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 583
+        "delta": 708
       }
     ],
     "garrytan/gstack": [
@@ -18619,7 +18619,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 248
+        "delta": 325
       }
     ],
     "labuladong/fucking-algorithm": [
@@ -18825,7 +18825,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 4
+        "delta": 5
       }
     ],
     "excalidraw/excalidraw": [
@@ -19063,7 +19063,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 93
+        "delta": 111
       }
     ],
     "harry0703/MoneyPrinterTurbo": [
@@ -19301,7 +19301,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 176
+        "delta": 225
       }
     ],
     "ggml-org/llama.cpp": [
@@ -19539,7 +19539,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 188
+        "delta": 226
       }
     ],
     "openai/codex": [
@@ -19777,7 +19777,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 247
+        "delta": 282
       }
     ],
     "Chalarangelo/30-seconds-of-code": [
@@ -20011,7 +20011,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 16
+        "delta": 24
       }
     ],
     "Graphify-Labs/graphify": [
@@ -20249,7 +20249,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 608
+        "delta": 727
       }
     ],
     "kubernetes/kubernetes": [
@@ -20471,7 +20471,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 9
+        "delta": 18
       }
     ],
     "react/react-native": [
@@ -20693,7 +20693,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 13
+        "delta": 16
       }
     ],
     "rustdesk/rustdesk": [
@@ -20931,7 +20931,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 327
+        "delta": 381
       }
     ],
     "shadcn-ui/ui": [
@@ -21165,7 +21165,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 154
+        "delta": 178
       }
     ],
     "electron/electron": [
@@ -21391,7 +21391,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 17
+        "delta": 22
       }
     ],
     "nodejs/node": [
@@ -21605,7 +21605,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 9
+        "delta": 14
       }
     ],
     "VoltAgent/awesome-design-md": [
@@ -21843,7 +21843,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 730
+        "delta": 875
       }
     ],
     "microsoft/generative-ai-for-beginners": [
@@ -22081,7 +22081,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 90
+        "delta": 108
       }
     ],
     "rust-lang/rust": [
@@ -22303,7 +22303,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 34
+        "delta": 51
       }
     ],
     "godotengine/godot": [
@@ -22541,7 +22541,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 115
+        "delta": 131
       }
     ],
     "2dust/v2rayN": [
@@ -22779,7 +22779,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 125
+        "delta": 147
       }
     ],
     "browser-use/browser-use": [
@@ -23017,7 +23017,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 167
+        "delta": 190
       }
     ],
     "immich-app/immich": [
@@ -23251,7 +23251,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 122
+        "delta": 153
       }
     ],
     "mrdoob/three.js": [
@@ -23489,7 +23489,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 173
+        "delta": 204
       }
     ],
     "jaywcjlove/awesome-mac": [
@@ -23727,7 +23727,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 102
+        "delta": 123
       }
     ],
     "earendil-works/pi": [
@@ -23965,7 +23965,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 194
+        "delta": 225
       }
     ],
     "JuliusBrussee/caveman": [
@@ -24203,7 +24203,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 226
+        "delta": 283
       }
     ],
     "TauricResearch/TradingAgents": [
@@ -24441,7 +24441,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 109
+        "delta": 136
       }
     ],
     "tauri-apps/tauri": [
@@ -24667,7 +24667,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 65
+        "delta": 81
       }
     ],
     "supabase/supabase": [
@@ -24893,7 +24893,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 45
+        "delta": 59
       }
     ],
     "microsoft/TypeScript": [
@@ -25123,7 +25123,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 13
+        "delta": 14
       }
     ],
     "fatedier/frp": [
@@ -25293,7 +25293,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 20
+        "delta": 21
       }
     ],
     "axios/axios": [
@@ -25479,7 +25479,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 43
+        "delta": 45
       }
     ],
     "addyosmani/agent-skills": [
@@ -25717,7 +25717,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 423
+        "delta": 500
       }
     ],
     "google-gemini/gemini-cli": [
@@ -25955,7 +25955,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 53
+        "delta": 62
       }
     ],
     "ruanyf/weekly": [
@@ -26193,7 +26193,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 206
+        "delta": 226
       }
     ],
     "microsoft/terminal": [
@@ -26755,7 +26755,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 370
+        "delta": 455
       }
     ],
     "fastapi/fastapi": [
@@ -27239,7 +27239,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 162
+        "delta": 206
       }
     ],
     "thedotmack/claude-mem": [
@@ -27473,7 +27473,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 160
+        "delta": 198
       }
     ],
     "angular/angular": [
@@ -27775,7 +27775,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 839
+        "delta": 988
       }
     ],
     "mui/material-ui": [
@@ -28027,7 +28027,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 510
+        "delta": 627
       }
     ],
     "ruvnet/RuView": [
@@ -28379,7 +28379,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 1069
+        "delta": 1235
       }
     ],
     "yt-dlp/yt-dlp": [
@@ -28617,7 +28617,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 388
+        "delta": 454
       }
     ],
     "microsoft/markitdown": [
@@ -28855,7 +28855,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 319
+        "delta": 385
       }
     ],
     "521xueweihan/HelloGitHub": [
@@ -29093,7 +29093,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 389
+        "delta": 438
       }
     ],
     "anthropics/skills": [
@@ -29331,7 +29331,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 469
+        "delta": 561
       }
     ],
     "github/gitignore": [
@@ -29787,7 +29787,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 8
+        "delta": 12
       }
     ],
     "papers-we-love/papers-we-love": [
@@ -29909,7 +29909,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 46
+        "delta": 50
       }
     ],
     "denoland/deno": [
@@ -30067,7 +30067,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 16
+        "delta": 18
       }
     ],
     "rasbt/LLMs-from-scratch": [
@@ -30289,7 +30289,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 60
+        "delta": 78
       }
     ],
     "sindresorhus/awesome": [
@@ -30527,7 +30527,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 745
+        "delta": 911
       }
     ],
     "donnemartin/system-design-primer": [
@@ -30765,7 +30765,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 147
+        "delta": 183
       }
     ],
     "DigitalPlatDev/FreeDomain": [
@@ -31003,7 +31003,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 137
+        "delta": 157
       }
     ],
     "trekhleb/javascript-algorithms": [
@@ -31209,7 +31209,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 8
+        "delta": 9
       }
     ],
     "jackfrued/Python-100-Days": [
@@ -31677,7 +31677,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 34
+        "delta": 42
       }
     ],
     "Hack-with-Github/Awesome-Hacking": [
@@ -31915,7 +31915,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 139
+        "delta": 175
       }
     ],
     "justjavac/free-programming-books-zh_CN": [
@@ -32389,7 +32389,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 278
+        "delta": 344
       }
     ],
     "ossu/computer-science": [
@@ -32627,7 +32627,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 185
+        "delta": 217
       }
     ],
     "d3/d3": [
@@ -32857,7 +32857,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 7
+        "delta": 9
       }
     ],
     "multica-ai/andrej-karpathy-skills": [
@@ -33095,7 +33095,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 240
+        "delta": 307
       }
     ],
     "getify/You-Dont-Know-JS": [
@@ -33484,6 +33484,10 @@
       {
         "date": "2026-12-15",
         "delta": 9
+      },
+      {
+        "date": "2026-12-16",
+        "delta": 6
       }
     ],
     "airbnb/javascript": [
@@ -33867,7 +33871,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 13
+        "delta": 19
       }
     ],
     "stablyai/orca": [
@@ -34101,7 +34105,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 4517
+        "delta": 5075
       }
     ],
     "CyC2018/CS-Notes": [
@@ -34477,7 +34481,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 573
+        "delta": 717
       }
     ],
     "jwasham/coding-interview-university": [
@@ -34643,7 +34647,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 34
+        "delta": 51
       }
     ],
     "sherlock-project/sherlock": [
@@ -34793,7 +34797,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 172
+        "delta": 220
       }
     ],
     "debpalash/VoiceStudio": [
@@ -34935,7 +34939,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 826
+        "delta": 997
       }
     ],
     "D4Vinci/Scrapling": [
@@ -35053,7 +35057,7 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 184
+        "delta": 209
       }
     ],
     "NationalSecurityAgency/ghidra": [
@@ -35111,7 +35115,13 @@
       },
       {
         "date": "2026-12-16",
-        "delta": 871
+        "delta": 1011
+      }
+    ],
+    "heygen-com/hyperframes": [
+      {
+        "date": "2026-12-16",
+        "delta": 445
       }
     ]
   }
